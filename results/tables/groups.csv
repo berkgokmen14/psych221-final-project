@@ -1,0 +1,5 @@
+,ssim,ssim,scielab,scielab,cielab,cielab,lpips,lpips
+,mean,median,mean,median,mean,median,mean,median
+group,,,,,,,,
+hdr,0.5059,0.5227,11.3037,11.0303,10.6057,10.9203,0.4851,0.4933
+multispectral,0.5923,0.6283,13.0402,12.4775,12.5676,13.1470,0.4584,0.4749
