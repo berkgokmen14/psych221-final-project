@@ -1,0 +1,5 @@
+,mannwhitney_p
+ssim,0.0063
+scielab,0.2870
+cielab,0.0052
+lpips,0.0024

@@ -1,4 +1,6 @@
-"""Turn the metric matrices into tables and figures under results/."""
+"""Turn the metric matrices into tables and figures under results/ (or results/<comparison>/)."""
+import sys
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -10,7 +12,11 @@ from src import data
 from src.metrics import METRICS, ssim
 
 
-FIGURES, TABLES = data.RESULTS / "figures", data.RESULTS / "tables"
+COMPARISON = sys.argv[1] if len(sys.argv) > 1 else data.DEFAULT
+REF, TEST = data.COMPARISONS[COMPARISON]
+R, T = data.LABELS[REF], data.LABELS[TEST]
+SOURCE = "photo" if REF == "camera" else f"{R} image"
+FIGURES, TABLES = data.results(COMPARISON) / "figures", data.results(COMPARISON) / "tables"
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100"]
 BASELINE, INK, MUTED = "#9b9a94", "#0b0b0b", "#52514e"
 RAMP = LinearSegmentedColormap.from_list("ramp", ["#fcfcfb", "#86b6ef", "#2a78d6", "#104281", "#0d366b"])
@@ -76,37 +82,37 @@ def ssim_terms(a, b):
             "structure (textured)": terms[2][mask].mean(), "textured fraction": mask.mean()}
 
 
-def per_pair(names, matrices, cams, ais):
+def per_pair(names, matrices, refs, tests):
     table = pd.DataFrame({"group": [family(n) for n in names],
                           "prompt_words": [len(data.prompt(n).split()) for n in names]}, index=names)
     for metric, m in matrices.items():
         rank, auc, baseline = retrieval(metric, m)
         table[metric], table[f"{metric}_baseline"] = np.diag(m), baseline
         table[f"{metric}_rank"], table[f"{metric}_auc"] = rank, auc
-    terms = pd.DataFrame([ssim_terms(c, a) for c, a in zip(cams, ais)], index=names)
-    cam_look = pd.DataFrame([appearance(c) for c in cams], index=names)
-    ai_look = pd.DataFrame([appearance(a) for a in ais], index=names)
-    return table.join(terms.add_prefix("ssim_")), terms, cam_look, ai_look
+    terms = pd.DataFrame([ssim_terms(r, t) for r, t in zip(refs, tests)], index=names)
+    ref_look = pd.DataFrame([appearance(r) for r in refs], index=names)
+    test_look = pd.DataFrame([appearance(t) for t in tests], index=names)
+    return table.join(terms.add_prefix("ssim_")), terms, ref_look, test_look
 
 
-def ssim_term_baseline(cams, ais):
-    n = len(cams)
-    return pd.DataFrame([ssim_terms(cams[i], ais[(i + k) % n]) for k in SHIFTS for i in range(n)])
+def ssim_term_baseline(refs, tests):
+    n = len(refs)
+    return pd.DataFrame([ssim_terms(refs[i], tests[(i + k) % n]) for k in SHIFTS for i in range(n)])
 
 
-def appearance_table(cam_look, ai_look):
+def appearance_table(ref_look, test_look):
     rows = []
-    for col in cam_look:
-        diff = ai_look[col] - cam_look[col]
-        rows.append({"statistic": col, "camera_mean": cam_look[col].mean(), "ai_mean": ai_look[col].mean(),
-                     "mean_diff_ai_minus_camera": diff.mean(), "ai_higher_fraction": (diff > 0).mean(),
-                     "spearman_camera_vs_ai": stats.spearmanr(cam_look[col], ai_look[col])[0],
-                     "wilcoxon_p": stats.wilcoxon(ai_look[col], cam_look[col]).pvalue})
+    for col in ref_look:
+        diff = test_look[col] - ref_look[col]
+        rows.append({"statistic": col, f"{REF}_mean": ref_look[col].mean(), f"{TEST}_mean": test_look[col].mean(),
+                     f"mean_diff_{TEST}_minus_{REF}": diff.mean(), f"{TEST}_higher_fraction": (diff > 0).mean(),
+                     f"spearman_{REF}_vs_{TEST}": stats.spearmanr(ref_look[col], test_look[col])[0],
+                     "wilcoxon_p": stats.wilcoxon(test_look[col], ref_look[col]).pvalue})
     return pd.DataFrame(rows).set_index("statistic")
 
 
-def drivers(table, cam_look, ai_look):
-    gaps = (ai_look - cam_look).abs().add_prefix("|Δ| ")
+def drivers(table, ref_look, test_look):
+    gaps = (test_look - ref_look).abs().add_prefix("|Δ| ")
     gaps["prompt words"] = table["prompt_words"]
     return pd.DataFrame({METRICS[m].NAME: [stats.spearmanr(table[m], gaps[c])[0] for c in gaps]
                          for m in METRICS}, index=gaps.columns)
@@ -126,7 +132,7 @@ def plot_distributions(matrices):
         ax.set(title=METRICS[metric].NAME, xlabel=f"score ({better} = more similar)", yticks=[])
         ax.grid(axis="y", visible=False)
     fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.16))
-    fig.suptitle("True pairs vs. mismatched camera/AI pairs (dashed = medians)", color=INK, y=1.04)
+    fig.suptitle(f"True pairs vs. mismatched {R}/{T} pairs (dashed = medians)", color=INK, y=1.04)
     fig.savefig(FIGURES / "distributions.png")
 
 
@@ -136,10 +142,10 @@ def plot_matrices(matrices):
         sim = -distance(metric, m)
         z = (sim - sim.mean(0)) / sim.std(0)
         im = ax.imshow(z, cmap=RAMP, vmin=-2, vmax=3)
-        ax.set(title=METRICS[metric].NAME, xlabel="AI image", ylabel="camera image", xticks=[], yticks=[])
+        ax.set(title=METRICS[metric].NAME, xlabel=f"{T} image", ylabel=f"{R} image", xticks=[], yticks=[])
         ax.grid(False)
-    fig.colorbar(im, ax=axes, shrink=0.8, label="similarity, z-scored per AI column")
-    fig.suptitle("Camera × AI similarity matrices: a dark diagonal means true pairs stand out", color=INK)
+    fig.colorbar(im, ax=axes, shrink=0.8, label=f"similarity, z-scored per {T} column")
+    fig.suptitle(f"{R[0].upper() + R[1:]} × {T} similarity matrices: a dark diagonal means true pairs stand out", color=INK)
     fig.savefig(FIGURES / "matrices.png")
 
 
@@ -151,8 +157,8 @@ def plot_retrieval(matrices):
         curve = [(rank <= k).mean() for k in ks]
         ax.plot(ks, curve, color=color, lw=2, label=f"{METRICS[metric].NAME} (top-1 {curve[0]:.0%})")
     ax.plot(ks, ks / 60, color=BASELINE, lw=1.5, ls="--", label="chance")
-    ax.set(xlim=(1, 60), ylim=(0, 1.02), xlabel="k (rank of true camera image among 60)",
-           ylabel="fraction of AI images", title="Identifying the source photo from its AI rendition")
+    ax.set(xlim=(1, 60), ylim=(0, 1.02), xlabel=f"k (rank of true {R} image among 60)",
+           ylabel=f"fraction of {T} images", title=f"Identifying the source {SOURCE} from its {T} rendition")
     ax.legend(loc="lower right", fontsize=8)
     fig.savefig(FIGURES / "retrieval.png")
 
@@ -190,26 +196,26 @@ def plot_metric_pairs(table):
     fig.savefig(FIGURES / "metric_agreement.png")
 
 
-def plot_appearance(cam_look, ai_look, groups):
+def plot_appearance(ref_look, test_look, groups):
     fig, axes = plt.subplots(2, 3, figsize=(11, 6.6))
-    for ax, col in zip(axes.flat, cam_look):
+    for ax, col in zip(axes.flat, ref_look):
         for color, (g, label) in zip(SERIES, GROUPS.items()):
             mask = groups == g
-            ax.scatter(cam_look[col][mask], ai_look[col][mask], s=16, color=color, label=label,
+            ax.scatter(ref_look[col][mask], test_look[col][mask], s=16, color=color, label=label,
                        edgecolor="#fcfcfb", linewidth=0.5)
-        lo, hi = min(cam_look[col].min(), ai_look[col].min()), max(cam_look[col].max(), ai_look[col].max())
+        lo, hi = min(ref_look[col].min(), test_look[col].min()), max(ref_look[col].max(), test_look[col].max())
         ax.plot([lo, hi], [lo, hi], color=BASELINE, ls="--", lw=1)
-        ax.set(title=col, xlabel="camera", ylabel="AI")
+        ax.set(title=col, xlabel=R, ylabel=T)
     axes[0, 0].legend(fontsize=8)
-    fig.suptitle("Global image statistics, AI vs. camera (dashed = identity)", color=INK)
+    fig.suptitle(f"Global image statistics, {T} vs. {R} (dashed = identity)", color=INK)
     fig.tight_layout()
     fig.savefig(FIGURES / "appearance.png")
 
 
-def plot_examples(metric, table, names, cams, ais):
+def plot_examples(metric, table, names, refs, tests):
     order = table[metric].sort_values(ascending=not METRICS[metric].HIGHER_IS_BETTER).index
     picks = list(order[:3]) + list(order[-3:])
-    maps = [METRICS[metric].spatial(cams[names.index(n)], ais[names.index(n)]) for n in picks]
+    maps = [METRICS[metric].spatial(refs[names.index(n)], tests[names.index(n)]) for n in picks]
     maps = [1 - m if METRICS[metric].HIGHER_IS_BETTER else m for m in maps]
     vmax = np.percentile(np.concatenate([m.ravel() for m in maps]), 99)
     label = "1 − SSIM map" if metric == "ssim" else f"{METRICS[metric].NAME} map"
@@ -217,7 +223,7 @@ def plot_examples(metric, table, names, cams, ais):
     for row, (n, m) in enumerate(zip(picks, maps)):
         i = names.index(n)
         tag = "best" if row < 3 else "worst"
-        for ax, img, title in zip(axes[row], [cams[i], ais[i], m], ["camera", "AI", label]):
+        for ax, img, title in zip(axes[row], [refs[i], tests[i], m], [R, T, label]):
             ax.imshow(img, cmap=RAMP, vmin=0, vmax=vmax) if img.ndim == 2 else ax.imshow(img)
             ax.set(xticks=[], yticks=[], title=title if row in (0, 3) else "")
             ax.grid(False)
@@ -232,27 +238,27 @@ def plot_examples(metric, table, names, cams, ais):
 def main():
     FIGURES.mkdir(parents=True, exist_ok=True)
     TABLES.mkdir(parents=True, exist_ok=True)
-    names = data.names()
-    matrices = {m: pd.read_csv(data.RESULTS / "matrices" / f"{m}.csv", index_col=0).loc[names, names].values
+    names = data.names(COMPARISON)
+    matrices = {m: pd.read_csv(data.results(COMPARISON) / "matrices" / f"{m}.csv", index_col=0).loc[names, names].values
                 for m in METRICS}
-    cams = [data.load(data.CAMERA, n) for n in names]
-    ais = [data.load(data.AI, n) for n in names]
+    refs = [data.load(data.FOLDERS[REF], n) for n in names]
+    tests = [data.load(data.FOLDERS[TEST], n) for n in names]
 
     summary = summarize(matrices)
-    table, terms, cam_look, ai_look = per_pair(names, matrices, cams, ais)
-    term_baseline = ssim_term_baseline(cams, ais)
-    looks = appearance_table(cam_look, ai_look)
+    table, terms, ref_look, test_look = per_pair(names, matrices, refs, tests)
+    term_baseline = ssim_term_baseline(refs, tests)
+    looks = appearance_table(ref_look, test_look)
     groups = table.groupby("group")[list(METRICS)].agg(["mean", "median"])
     groups_p = pd.Series({m: stats.mannwhitneyu(*[table[table.group == g][m] for g in GROUPS]).pvalue
                           for m in METRICS}, name="mannwhitney_p")
     agreement = table[list(METRICS)].corr("spearman")
-    driver = drivers(table, cam_look, ai_look)
+    driver = drivers(table, ref_look, test_look)
     terms_summary = pd.DataFrame({"true_pairs": terms.mean(), "mismatched_pairs": term_baseline.mean()})
 
     outputs = {"summary": summary, "per_pair": table, "appearance": looks, "groups": groups,
                "groups_test": groups_p, "metric_agreement": agreement, "drivers": driver,
                "ssim_terms": terms_summary,
-               "appearance_camera": cam_look, "appearance_ai": ai_look}
+               f"appearance_{REF}": ref_look, f"appearance_{TEST}": test_look}
     for name, df in outputs.items():
         df.to_csv(TABLES / f"{name}.csv", float_format="%.4f")
 
@@ -261,9 +267,9 @@ def main():
     plot_retrieval(matrices)
     plot_ssim_terms(terms, term_baseline)
     plot_metric_pairs(table)
-    plot_appearance(cam_look, ai_look, table.group.values)
+    plot_appearance(ref_look, test_look, table.group.values)
     for metric in METRICS:
-        plot_examples(metric, table, names, cams, ais)
+        plot_examples(metric, table, names, refs, tests)
 
     with pd.option_context("display.width", 200, "display.precision", 4, "display.max_columns", 20):
         for name in ["summary", "ssim_terms", "appearance", "groups", "groups_test", "metric_agreement", "drivers"]:

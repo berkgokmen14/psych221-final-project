@@ -1,0 +1,7 @@
+statistic,ai_mean,dwt-dct_mean,mean_diff_dwt-dct_minus_ai,dwt-dct_higher_fraction,spearman_ai_vs_dwt-dct,wilcoxon_p
+mean L*,21.9310,21.9317,0.0008,0.4667,0.9999,0.5758
+contrast (sd L*),14.9996,15.0036,0.0040,0.6833,1.0000,0.0067
+mean chroma C*,14.5712,14.4685,-0.1027,0.1167,0.9997,0.0000
+mean a*,2.2623,2.3206,0.0583,0.7167,0.9989,0.0001
+mean b*,9.1300,9.0098,-0.1202,0.1500,0.9997,0.0000
+sharpness (|∇L*|),1.9070,1.9454,0.0384,1.0000,0.9996,0.0000

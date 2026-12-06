@@ -1,0 +1,7 @@
+statistic,ai_mean,trustmark_mean,mean_diff_trustmark_minus_ai,trustmark_higher_fraction,spearman_ai_vs_trustmark,wilcoxon_p
+mean L*,21.9310,21.7224,-0.2086,0.0000,1.0000,0.0000
+contrast (sd L*),14.9996,14.9242,-0.0754,0.0667,0.9998,0.0000
+mean chroma C*,14.5712,14.5543,-0.0169,0.4500,0.9998,0.0079
+mean a*,2.2623,2.2727,0.0104,0.9000,1.0000,0.0000
+mean b*,9.1300,9.1123,-0.0176,0.3667,0.9999,0.0007
+sharpness (|∇L*|),1.9070,1.9083,0.0014,0.6333,1.0000,0.1135
