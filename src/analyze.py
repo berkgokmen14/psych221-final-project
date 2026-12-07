@@ -4,7 +4,7 @@ import sys
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from matplotlib.colors import LinearSegmentedColormap
+from matplotlib import colormaps
 from scipy import stats
 from skimage.color import rgb2lab
 
@@ -17,9 +17,11 @@ REF, TEST = data.COMPARISONS[COMPARISON]
 R, T = data.LABELS[REF], data.LABELS[TEST]
 SOURCE = "photo" if REF == "camera" else f"{R} image"
 FIGURES, TABLES = data.results(COMPARISON) / "figures", data.results(COMPARISON) / "tables"
-SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100"]
 BASELINE, INK, MUTED = "#9b9a94", "#0b0b0b", "#52514e"
-RAMP = LinearSegmentedColormap.from_list("ramp", ["#fcfcfb", "#86b6ef", "#2a78d6", "#104281", "#0d366b"])
+RAMP = colormaps["viridis"]
+# Categorical colours: n evenly spaced viridis samples, stopping short of the pale yellow end for contrast.
+series = lambda n: [RAMP(v) for v in np.linspace(0, 0.85, n)]  # noqa: E731
+ACCENT = series(1)[0]
 GROUPS = {"hdr": "HDR scenes", "multispectral": "Multispectral scenes"}
 SHIFTS = range(11, 60, 11)
 
@@ -124,16 +126,16 @@ def plot_distributions(matrices):
         paired, unpaired = np.diag(m), m[~np.eye(len(m), dtype=bool)]
         bins = np.linspace(min(m.min(), 0) if metric == "ssim" else 0, m.max(), 30)
         ax.hist(unpaired, bins, density=True, color=BASELINE, alpha=0.6, label="Mismatched pairs (n=3540)")
-        ax.hist(paired, bins, density=True, color=SERIES[0], alpha=0.8, label="True pairs (n=60)",
+        ax.hist(paired, bins, density=True, color=ACCENT, alpha=0.8, label="True pairs (n=60)",
                 edgecolor="#fcfcfb", linewidth=0.5)
-        ax.axvline(np.median(paired), color=SERIES[0], lw=1.5, ls="--")
+        ax.axvline(np.median(paired), color=ACCENT, lw=1.5, ls="--")
         ax.axvline(np.median(unpaired), color=MUTED, lw=1.5, ls="--")
         better = "higher" if METRICS[metric].HIGHER_IS_BETTER else "lower"
         ax.set(title=METRICS[metric].NAME, xlabel=f"score ({better} = more similar)", yticks=[])
         ax.grid(axis="y", visible=False)
     fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.16))
     fig.suptitle(f"True pairs vs. mismatched {R}/{T} pairs (dashed = medians)", color=INK, y=1.04)
-    fig.savefig(FIGURES / "distributions.png")
+    fig.savefig(FIGURES / "distributions.svg")
 
 
 def plot_matrices(matrices):
@@ -145,14 +147,14 @@ def plot_matrices(matrices):
         ax.set(title=METRICS[metric].NAME, xlabel=f"{T} image", ylabel=f"{R} image", xticks=[], yticks=[])
         ax.grid(False)
     fig.colorbar(im, ax=axes, shrink=0.8, label=f"similarity, z-scored per {T} column")
-    fig.suptitle(f"{R[0].upper() + R[1:]} × {T} similarity matrices: a dark diagonal means true pairs stand out", color=INK)
-    fig.savefig(FIGURES / "matrices.png")
+    fig.suptitle(f"{R[0].upper() + R[1:]} × {T} similarity matrices: a bright diagonal means true pairs stand out", color=INK)
+    fig.savefig(FIGURES / "matrices.svg")
 
 
 def plot_retrieval(matrices):
     fig, ax = plt.subplots(figsize=(5.5, 3.6))
     ks = np.arange(1, 61)
-    for color, (metric, m) in zip(SERIES, matrices.items()):
+    for color, (metric, m) in zip(series(len(matrices)), matrices.items()):
         rank = retrieval(metric, m)[0]
         curve = [(rank <= k).mean() for k in ks]
         ax.plot(ks, curve, color=color, lw=2, label=f"{METRICS[metric].NAME} (top-1 {curve[0]:.0%})")
@@ -160,7 +162,7 @@ def plot_retrieval(matrices):
     ax.set(xlim=(1, 60), ylim=(0, 1.02), xlabel=f"k (rank of true {R} image among 60)",
            ylabel=f"fraction of {T} images", title=f"Identifying the source {SOURCE} from its {T} rendition")
     ax.legend(loc="lower right", fontsize=8)
-    fig.savefig(FIGURES / "retrieval.png")
+    fig.savefig(FIGURES / "retrieval.svg")
 
 
 def plot_ssim_terms(terms, baseline):
@@ -168,22 +170,22 @@ def plot_ssim_terms(terms, baseline):
     fig, ax = plt.subplots(figsize=(6.5, 3.4))
     for x, col in enumerate(terms):
         jitter = np.random.default_rng(x).uniform(-0.12, 0.12, len(terms))
-        ax.scatter(x + jitter, terms[col], s=12, color=SERIES[0], alpha=0.7,
+        ax.scatter(x + jitter, terms[col], s=12, color=ACCENT, alpha=0.7,
                    label="true pairs" if x == 0 else None)
         ax.hlines(baseline[col].mean(), x - 0.3, x + 0.3, color=MUTED, lw=2,
                   label="mismatched-pair mean" if x == 0 else None)
-        ax.hlines(terms[col].mean(), x - 0.3, x + 0.3, color=SERIES[0], lw=2)
+        ax.hlines(terms[col].mean(), x - 0.3, x + 0.3, color=ACCENT, lw=2)
     ax.set(xticks=range(4), xticklabels=[c.replace(" (", "\n(") for c in terms], ylabel="mean over image",
            title="SSIM = luminance × contrast × structure")
     ax.legend(loc="center left", fontsize=8)
-    fig.savefig(FIGURES / "ssim_terms.png")
+    fig.savefig(FIGURES / "ssim_terms.svg")
 
 
 def plot_metric_pairs(table):
     pairs = [("ssim", "lpips"), ("scielab", "lpips"), ("scielab", "ssim"), ("cielab", "scielab")]
     fig, axes = plt.subplots(1, 4, figsize=(14, 3.3))
     for ax, (x, y) in zip(axes, pairs):
-        for color, (g, label) in zip(SERIES, GROUPS.items()):
+        for color, (g, label) in zip(series(len(GROUPS)), GROUPS.items()):
             t = table[table.group == g]
             ax.scatter(t[x], t[y], s=16, color=color, label=label, edgecolor="#fcfcfb", linewidth=0.5)
         if (x, y) == ("cielab", "scielab"):
@@ -193,13 +195,13 @@ def plot_metric_pairs(table):
         ax.set(xlabel=METRICS[x].NAME, ylabel=METRICS[y].NAME, title=f"Spearman ρ = {rho:.2f}")
     axes[0].legend(fontsize=8)
     fig.suptitle("How the metrics agree on the 60 true pairs", color=INK, y=1.04)
-    fig.savefig(FIGURES / "metric_agreement.png")
+    fig.savefig(FIGURES / "metric_agreement.svg")
 
 
 def plot_appearance(ref_look, test_look, groups):
     fig, axes = plt.subplots(2, 3, figsize=(11, 6.6))
     for ax, col in zip(axes.flat, ref_look):
-        for color, (g, label) in zip(SERIES, GROUPS.items()):
+        for color, (g, label) in zip(series(len(GROUPS)), GROUPS.items()):
             mask = groups == g
             ax.scatter(ref_look[col][mask], test_look[col][mask], s=16, color=color, label=label,
                        edgecolor="#fcfcfb", linewidth=0.5)
@@ -209,7 +211,7 @@ def plot_appearance(ref_look, test_look, groups):
     axes[0, 0].legend(fontsize=8)
     fig.suptitle(f"Global image statistics, {T} vs. {R} (dashed = identity)", color=INK)
     fig.tight_layout()
-    fig.savefig(FIGURES / "appearance.png")
+    fig.savefig(FIGURES / "appearance.svg")
 
 
 def plot_examples(metric, table, names, refs, tests):
@@ -228,10 +230,10 @@ def plot_examples(metric, table, names, refs, tests):
             ax.set(xticks=[], yticks=[], title=title if row in (0, 3) else "")
             ax.grid(False)
         axes[row, 0].set_ylabel(f"{tag}: {n.split('__')[1]}\n{table.loc[n, metric]:.3f}", fontsize=8)
-    fig.suptitle(f"{METRICS[metric].NAME}: three most and three least similar pairs (darker map = more different)",
+    fig.suptitle(f"{METRICS[metric].NAME}: three most and three least similar pairs (brighter map = more different)",
                  color=INK, fontsize=10, y=1.01)
     fig.tight_layout()
-    fig.savefig(FIGURES / f"examples_{metric}.png")
+    fig.savefig(FIGURES / f"examples_{metric}.svg")
     plt.close(fig)
 
 

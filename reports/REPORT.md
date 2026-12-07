@@ -42,7 +42,7 @@ src/
 results/
   matrices/<metric>.csv  full camera × AI score matrices
   tables/*.csv           summary, per-pair, appearance, agreement, drivers, group tables
-  figures/*.png          figures referenced below
+  figures/*.svg          figures referenced below
 ```
 
 Run `make setup` once to create the local conda env in `.conda/`, then `make` (or `make -j4 metrics && make analysis`). The four matrices
@@ -103,11 +103,11 @@ therefore cannot be read in absolute terms ("SSIM = 0.53 is bad"). Every metric 
 
 (Chance top-1 = 1.7%. All Wilcoxon p < 2×10⁻¹¹.)
 
-![distributions](../results/figures/distributions.png)
+![distributions](../results/figures/distributions.svg)
 
-![matrices](../results/figures/matrices.png)
+![matrices](../results/figures/matrices.svg)
 
-![retrieval](../results/figures/retrieval.png)
+![retrieval](../results/figures/retrieval.svg)
 
 **Headline:** under every metric, the AI images are far more similar to their own photographs than to unrelated ones,
 so the prompts carry real, scene-specific information. The metrics differ sharply in how *reliably* they detect this.
@@ -123,7 +123,7 @@ The per-image AUC and retrieval numbers are the better guide to how well a metri
 
 ### 5.1 SSIM: it responds mostly to brightness layout and scene flatness, not structure
 
-![ssim terms](../results/figures/ssim_terms.png)
+![ssim terms](../results/figures/ssim_terms.svg)
 
 | SSIM term (image mean) | True pairs | Mismatched pairs* |
 |---|---|---|
@@ -158,11 +158,11 @@ Observations:
 - **The true pair's lead is small.** The median gap between an AI image's true photograph and its best wrong match is
   0.004 SSIM, only 3% of the mismatched-pair sd.
 
-![ssim examples](../results/figures/examples_ssim.png)
+![ssim examples](../results/figures/examples_ssim.svg)
 
 ### 5.2 S-CIELAB: it measures colour and exposure fidelity, and is good at it
 
-![scielab examples](../results/figures/examples_scielab.png)
+![scielab examples](../results/figures/examples_scielab.svg)
 
 - **Typical colour error is large.** The median true pair has a mean ΔE00 of 11.7. A ΔE00 of about 1 is a
   just-noticeable difference and 5–10 is clearly visible, so true pairs are far from colourimetric matches. They are
@@ -198,7 +198,7 @@ Observations:
 
 ### 5.3 LPIPS: it captures scene identity
 
-![lpips examples](../results/figures/examples_lpips.png)
+![lpips examples](../results/figures/examples_lpips.svg)
 
 - **Retrieval is perfect.** For every AI image, the true photograph has the lowest LPIPS of all 60 photographs
   (AUC = 1.000). The smallest gap between the true photograph and the best wrong match is 0.019. The median gap is
@@ -213,11 +213,11 @@ Observations:
 - LPIPS agrees most with SSIM (ρ = −0.72) and moderately with S-CIELAB (ρ = 0.58). Of the three, it is the metric
   that best captures "the same scene, re-photographed."
 
-![metric agreement](../results/figures/metric_agreement.png)
+![metric agreement](../results/figures/metric_agreement.svg)
 
 ## 6. Global appearance: what the generator reproduces and what it shifts
 
-![appearance](../results/figures/appearance.png)
+![appearance](../results/figures/appearance.svg)
 
 | Statistic | Camera mean | AI mean | AI − camera | AI higher in | ρ(camera, AI) | Wilcoxon p |
 |---|---|---|---|---|---|---|

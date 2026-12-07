@@ -55,7 +55,7 @@ byte-for-byte. The metric implementations and evaluation design (§3.1–3.2 of 
 (Mean ± sd over the 60 true pairs. For every watermark and metric: AUC = 1.000, top-1 = 100%, Wilcoxon p < 10⁻¹⁰.
 Mismatched AI-vs-marked pairs give SSIM ≈ 0.33, S-CIELAB ≈ 26.2, LPIPS ≈ 0.76, close to the camera-vs-AI baseline.)
 
-![distributions](../results/ai-vs-pixelseal/figures/distributions.png)
+![distributions](../results/ai-vs-pixelseal/figures/distributions.svg)
 
 **Headline:** all three watermarks stay below one just-noticeable difference. The worst single image is TrustMark's
 `EsserBlocks` at S-CIELAB ΔE00 0.65, against a JND of about 1. The mean colour difference is 30–43× smaller than the
@@ -82,7 +82,7 @@ A single cut-off, such as LPIPS < 0.1 or ΔE00 < 1, labels every pair correctly.
 SSIM and LPIPS, against 1.8 and 3.2 for camera vs. AI. All four metrics confirm that the watermarks preserve scene identity
 completely. That is expected, but it confirms that the full-matrix design behaves sensibly at the other extreme.
 
-![matrices](../results/ai-vs-trustmark/figures/matrices.png)
+![matrices](../results/ai-vs-trustmark/figures/matrices.svg)
 
 ### 5.2 SSIM: structure is preserved, so luminance decides
 
@@ -93,7 +93,7 @@ completely. That is expected, but it confirms that the full-matrix design behave
 | Structure `s` (all windows) | 0.9961 | 0.9972 | 0.9967 | 0.694 |
 | Structure `s` (textured windows) | 0.9990 | 0.9993 | 0.9985 | 0.156 |
 
-![ssim terms](../results/ai-vs-pixelseal/figures/ssim_terms.png)
+![ssim terms](../results/ai-vs-pixelseal/figures/ssim_terms.svg)
 
 - **Local correlation in textured windows is 0.999.** For camera vs. AI it was 0.16, no better than unrelated images.
   The watermarks keep pixel structure intact; the generator does not.
@@ -128,7 +128,7 @@ SSIM variation (ρ = +0.86). The multispectral studio scenes are brighter and mo
 the HDR outdoor scenes for PixelSeal on SSIM, CIELAB and LPIPS (Mann–Whitney p ≤ 0.007), and for DWT-DCT on S-CIELAB
 (p = 0.003).
 
-![pixelseal ssim examples](../results/ai-vs-pixelseal/figures/examples_ssim.png)
+![pixelseal ssim examples](../results/ai-vs-pixelseal/figures/examples_ssim.svg)
 
 ### 5.4 S-CIELAB vs. CIELAB: the spatial filter separates the designs
 
@@ -145,7 +145,7 @@ For camera vs. AI, S-CIELAB and CIELAB agreed almost perfectly (ρ = 0.98) becau
 For watermarks, the agreement drops to ρ = 0.65–0.83, and the spatial model clearly ranks the designs differently. Its
 human-vision model matters more for small, structured perturbations than for large content errors.
 
-![trustmark scielab examples](../results/ai-vs-trustmark/figures/examples_scielab.png)
+![trustmark scielab examples](../results/ai-vs-trustmark/figures/examples_scielab.svg)
 
 ### 5.5 The metrics disagree about where a watermark is visible
 
@@ -161,7 +161,7 @@ image lightness (ρ = +0.84) and chroma (+0.75): its worst images are the bright
 error shrinks with both (−0.66 and −0.75): its worst images are dark churches. Near threshold, "where is the watermark
 most visible?" depends on the metric's model of vision. Only a human study could settle it.
 
-![metric agreement](../results/ai-vs-trustmark/figures/metric_agreement.png)
+![metric agreement](../results/ai-vs-trustmark/figures/metric_agreement.svg)
 
 ## 6. Global appearance: small but systematic shifts
 
@@ -187,7 +187,7 @@ were −2.4 L\*, +2.0 b\* and +17% sharpness. They are also systematic, and each
 These signatures drive the per-image scores. For DWT-DCT and PixelSeal, LPIPS correlates most with the sharpness change
 (ρ = 0.70 and 0.68), and DWT-DCT's S-CIELAB error correlates with its a\* shift (0.74).
 
-![appearance](../results/ai-vs-dwt-dct/figures/appearance.png)
+![appearance](../results/ai-vs-dwt-dct/figures/appearance.svg)
 
 ## 7. Conclusions
 
