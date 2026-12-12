@@ -38,15 +38,19 @@ src/
     ssim.py              SSIM with its luminance / contrast / structure terms
     scielab.py           S-CIELAB (spatial CIELAB) with CIEDE2000
     cielab.py            plain per-pixel CIEDE2000 (S-CIELAB without the spatial filter)
-    lpips.py             LPIPS, AlexNet backbone
+    lpips.py             LPIPS, AlexNet backbone (feature-cached full-matrix scoring)
+    lpips_vgg.py         LPIPS, VGG-16 backbone
+  lpips_layers.py        per-layer split of LPIPS for both backbones (`make lpips-layers`)
 results/
   matrices/<metric>.csv  full camera × AI score matrices
-  tables/*.csv           summary, per-pair, appearance, agreement, drivers, group tables
+  matrices/lpips_layers_<net>.npy  per-layer camera × AI LPIPS terms (5 × 60 × 60)
+  tables/*.csv           summary, per-pair, appearance, agreement, drivers, group, lpips_layers tables
   figures/*.svg          figures referenced below
 ```
 
-Run `make setup` once to create the local conda env in `.conda/`, then `make` (or `make -j4 metrics && make analysis`). The four matrices
-take about 12 minutes on a 12-core CPU when computed in parallel; the analysis takes about 40 seconds. `make clean`
+Run `make setup` once to create the local conda env in `.conda/`, then `make` (or `make -j4 metrics && make analysis`). The four
+original matrices take about 12 minutes on a 12-core CPU when computed in parallel. LPIPS (VGG) adds about 10
+minutes, and the analysis takes about 40 seconds. `make clean`
 removes `results/`.
 
 ### 3.1 Metric implementations
@@ -72,8 +76,10 @@ Nyquist limit is 16.5 cycles/deg. Checks run on the implementation:
 **CIELAB ΔE00**, as a reference. It is the same colour-difference computation without spatial filtering. Comparing
 it with S-CIELAB isolates what the human-vision spatial model contributes.
 
-**LPIPS** (Zhang et al., 2018). The `lpips` package (v0.1 linear calibration) with an AlexNet backbone, inputs
-scaled to [−1, 1].
+**LPIPS** (Zhang et al., 2018). The `lpips` package (v0.1 linear calibration), inputs scaled to [−1, 1], run with
+both of its standard backbones: **AlexNet** (the package default) and **VGG-16**. Each image's normalised features
+are computed once and reused for all 60 of its pairings. This reproduces `lpips.LPIPS.forward` to within 1×10⁻⁷ and
+brings the VGG matrix from about 2.4 h to about 10 min on CPU.
 
 ### 3.2 Evaluation design
 
@@ -99,7 +105,8 @@ therefore cannot be read in absolute terms ("SSIM = 0.53 is bad"). Every metric 
 | SSIM ↑ | 0.533 ± 0.132 (0.545) | 0.346 ± 0.106 | 1.76 | 0.925 | 55.0% | 75.0% |
 | S-CIELAB ΔE00 ↓ | 11.85 ± 4.77 (11.66) | 26.82 ± 11.17 | 1.34 | 0.987 | 78.3% | 95.0% |
 | CIELAB ΔE00 ↓ | 11.23 ± 4.24 (11.28) | 24.86 ± 10.66 | 1.28 | 0.977 | 78.3% | 91.7% |
-| LPIPS ↓ | 0.477 ± 0.083 (0.490) | 0.764 ± 0.090 | 3.19 | **1.000** | **100%** | **100%** |
+| LPIPS (AlexNet) ↓ | 0.477 ± 0.083 (0.490) | 0.764 ± 0.090 | **3.19** | **1.000** | **100%** | **100%** |
+| LPIPS (VGG) ↓ | 0.546 ± 0.060 (0.551) | 0.784 ± 0.106 | 2.25 | **1.000** | **100%** | **100%** |
 
 (Chance top-1 = 1.7%. All Wilcoxon p < 2×10⁻¹¹.)
 
@@ -215,6 +222,53 @@ Observations:
 
 ![metric agreement](../results/figures/metric_agreement.svg)
 
+### 5.4 LPIPS backbone: AlexNet vs. VGG
+
+Both backbones rank the true photograph first for all 60 AI images (AUC = 1.000). Ranking accuracy is saturated, so
+the comparison has to look at **how much margin** each backbone gives:
+
+| | AlexNet | VGG |
+|---|---|---|
+| True pairs, mean (range) | 0.477 (0.28–0.69) | 0.546 (0.41–0.72) |
+| Mismatched pairs, mean ± sd | 0.764 ± 0.090 | 0.784 ± 0.106 |
+| Separation d′ | **3.19** | 2.25 |
+| Median gap to best wrong photo, in column sds | **1.63** | 0.88 |
+| Smallest gap to best wrong photo | **0.019** (`deepShadow1`) | 0.006 (`shadow5_1p`) |
+| Mismatched pairs below the worst true pair | **20%** | 29% |
+
+AlexNet gives the larger margin for 53 of 60 AI images (Wilcoxon p = 2×10⁻⁹). The two backbones agree on which pairs
+are good (Spearman ρ = 0.90 on true pairs). The largest rank changes are `EsserBlocks` and `books` (worse under VGG)
+and `stone2` (better). Neither backbone shows an HDR/multispectral difference (p = 0.32 and 0.82).
+
+**Why VGG separates less: its first layer.** LPIPS is a weighted sum of five layer terms (`results/tables/lpips_layers.csv`):
+
+| Layer | AlexNet share of true-pair score | AlexNet d′ | VGG share of true-pair score | VGG d′ |
+|---|---|---|---|---|
+| 1 | 6% | 1.27 | 14% | 1.36 |
+| 2 | 20% | 2.86 | 17% | 2.22 |
+| 3 | 26% | 3.11 | 20% | 3.05 |
+| 4 | 29% | 3.86 | 26% | 3.19 |
+| 5 | 18% | 3.18 | 23% | 4.08 |
+| **Layers 2–5** | | **4.06** | | **4.16** |
+| **Total** | | 3.19 | | 2.25 |
+
+- In both networks, layer 1 is the weakest discriminator (d′ ≈ 1.3). It responds to pixel-scale edges, brightness
+  and colour, which differ a lot between unrelated scenes but say little about whether two images show the same scene.
+  Across mismatched pairs it tracks the exposure gap |ΔL\*| (ρ = 0.40 VGG, 0.56 AlexNet).
+- VGG gives layer 1 far more influence. Its `relu1_2` map is full resolution (512 × 512, 5 × 5-pixel receptive
+  field), against AlexNet's stride-4 11 × 11 `conv1` (127 × 127). Its calibrated linear weights on that layer are also
+  about 3× larger (sum 6.9 vs. 2.4). Layer 1 makes up 26% of VGG's mismatched-pair score, against 12% for AlexNet,
+  and **84% of the variance** of VGG's mismatched-pair scores, against 44%.
+- Drop layer 1 and the backbones are equally good: d′ = 4.16 (VGG) vs. 4.06 (AlexNet). VGG's median gap to the
+  best wrong photo rises from 0.88 to 2.36 column sds, against 2.17 for AlexNet's layers 2–5. VGG's deep layers
+  (4–5) are in fact the single most discriminative layers of either network (layer 5 d′ = 4.08).
+
+So the two backbones see scene identity equally well in their mid and deep features. AlexNet scores better here because
+its total puts less weight on low-level appearance noise. That noise is large in this task because the AI images are
+unregistered and re-invent fine texture. LPIPS-VGG's heavier low-level weighting suits its original use, judging
+small distortions of *aligned* patches, but it costs margin for unregistered generated images. AlexNet remains the
+better default for this comparison.
+
 ## 6. Global appearance: what the generator reproduces and what it shifts
 
 ![appearance](../results/figures/appearance.svg)
@@ -267,6 +321,8 @@ colourfulness of each scene. Contrast and average chroma show no systematic bias
    energy) than the photographs, despite explicit prompt instructions about softness.
 5. **Metric suitability for this comparison:**
    - **LPIPS** is the right tool to ask "is this the same scene?" It ranks perfectly but lacks an absolute threshold.
+     The AlexNet backbone gives clearly larger margins than VGG (d′ 3.19 vs. 2.25), because VGG weights its
+     full-resolution first layer heavily. Without that layer the two backbones are equivalent.
    - **S-CIELAB** is the right tool to ask "how accurate is the colour and tone?" It is dominated by global
      exposure and white-balance shifts. Its spatial model matters little here because the errors are low-frequency.
    - **SSIM** is a poor tool for unregistered generated images. Its structure term carries no information, and its

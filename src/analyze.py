@@ -121,7 +121,7 @@ def drivers(table, ref_look, test_look):
 
 
 def plot_distributions(matrices):
-    fig, axes = plt.subplots(1, 4, figsize=(13, 3))
+    fig, axes = plt.subplots(1, len(matrices), figsize=(3.25 * len(matrices), 3))
     for ax, (metric, m) in zip(axes, matrices.items()):
         paired, unpaired = np.diag(m), m[~np.eye(len(m), dtype=bool)]
         bins = np.linspace(min(m.min(), 0) if metric == "ssim" else 0, m.max(), 30)
@@ -139,7 +139,7 @@ def plot_distributions(matrices):
 
 
 def plot_matrices(matrices):
-    fig, axes = plt.subplots(1, 4, figsize=(14, 3.8))
+    fig, axes = plt.subplots(1, len(matrices), figsize=(3.5 * len(matrices), 3.8))
     for ax, (metric, m) in zip(axes, matrices.items()):
         sim = -distance(metric, m)
         z = (sim - sim.mean(0)) / sim.std(0)
@@ -182,8 +182,8 @@ def plot_ssim_terms(terms, baseline):
 
 
 def plot_metric_pairs(table):
-    pairs = [("ssim", "lpips"), ("scielab", "lpips"), ("scielab", "ssim"), ("cielab", "scielab")]
-    fig, axes = plt.subplots(1, 4, figsize=(14, 3.3))
+    pairs = [("ssim", "lpips"), ("scielab", "lpips"), ("scielab", "ssim"), ("cielab", "scielab"), ("lpips", "lpips_vgg")]
+    fig, axes = plt.subplots(1, len(pairs), figsize=(3.5 * len(pairs), 3.3))
     for ax, (x, y) in zip(axes, pairs):
         for color, (g, label) in zip(series(len(GROUPS)), GROUPS.items()):
             t = table[table.group == g]

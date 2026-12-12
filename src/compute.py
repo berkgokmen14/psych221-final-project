@@ -14,7 +14,7 @@ def main(metric, comparison=data.DEFAULT):
     start = time.time()
     refs = [m.prepare(data.load(data.FOLDERS[ref], n)) for n in names]
     tests = [m.prepare(data.load(data.FOLDERS[test], n)) for n in names]
-    matrix = [[m.score(r, t) for t in tests] for r in refs]
+    matrix = m.matrix(refs, tests) if hasattr(m, "matrix") else [[m.score(r, t) for t in tests] for r in refs]
     out = data.results(comparison) / "matrices"
     out.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(matrix, index=names, columns=names).rename_axis(ref).to_csv(out / f"{metric}.csv")

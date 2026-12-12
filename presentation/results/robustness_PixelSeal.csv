@@ -1,0 +1,2161 @@
+method,name,attack,image,score,detected
+PixelSeal,hdr__BBQsite1,None,marked,1.0,True
+PixelSeal,hdr__BBQsite1,None,clean,0.4609375,False
+PixelSeal,hdr__BBQsite1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__BBQsite1,JPEG 90,clean,0.47265625,False
+PixelSeal,hdr__BBQsite1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__BBQsite1,JPEG 75,clean,0.453125,False
+PixelSeal,hdr__BBQsite1,JPEG 50,marked,0.99609375,True
+PixelSeal,hdr__BBQsite1,JPEG 50,clean,0.51171875,False
+PixelSeal,hdr__BBQsite1,JPEG 30,marked,0.9296875,True
+PixelSeal,hdr__BBQsite1,JPEG 30,clean,0.5078125,False
+PixelSeal,hdr__BBQsite1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__BBQsite1,Resize 0.75×,clean,0.5078125,False
+PixelSeal,hdr__BBQsite1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__BBQsite1,Resize 0.5×,clean,0.51171875,False
+PixelSeal,hdr__BBQsite1,Resize 0.25×,marked,0.97265625,True
+PixelSeal,hdr__BBQsite1,Resize 0.25×,clean,0.4609375,False
+PixelSeal,hdr__BBQsite1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__BBQsite1,Blur σ=1,clean,0.48046875,False
+PixelSeal,hdr__BBQsite1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__BBQsite1,Blur σ=2,clean,0.51171875,False
+PixelSeal,hdr__BBQsite1,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__BBQsite1,Noise σ=5,clean,0.52734375,False
+PixelSeal,hdr__BBQsite1,Noise σ=15,marked,0.8828125,False
+PixelSeal,hdr__BBQsite1,Noise σ=15,clean,0.5,False
+PixelSeal,hdr__BBQsite1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__BBQsite1,Brightness +30%,clean,0.47265625,False
+PixelSeal,hdr__BBQsite1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__BBQsite1,Contrast −30%,clean,0.4765625,False
+PixelSeal,hdr__BBQsite1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__BBQsite1,Saturation +50%,clean,0.47265625,False
+PixelSeal,hdr__BBQsite1,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__BBQsite1,Crop 75%,clean,0.5078125,False
+PixelSeal,hdr__BBQsite1,Rotate 2°,marked,0.99609375,True
+PixelSeal,hdr__BBQsite1,Rotate 2°,clean,0.53125,False
+PixelSeal,hdr__BBQsite1,Flip,marked,0.99609375,True
+PixelSeal,hdr__BBQsite1,Flip,clean,0.48828125,False
+PixelSeal,hdr__OfficeLightOnPerson,None,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,None,clean,0.4765625,False
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 90,marked,0.99609375,True
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 90,clean,0.44140625,False
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 75,marked,0.9921875,True
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 75,clean,0.4921875,False
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 50,marked,0.9453125,True
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 50,clean,0.51171875,False
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 30,marked,0.8515625,False
+PixelSeal,hdr__OfficeLightOnPerson,JPEG 30,clean,0.50390625,False
+PixelSeal,hdr__OfficeLightOnPerson,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,Resize 0.75×,clean,0.48046875,False
+PixelSeal,hdr__OfficeLightOnPerson,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,Resize 0.5×,clean,0.5,False
+PixelSeal,hdr__OfficeLightOnPerson,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__OfficeLightOnPerson,Resize 0.25×,clean,0.46875,False
+PixelSeal,hdr__OfficeLightOnPerson,Blur σ=1,marked,0.99609375,True
+PixelSeal,hdr__OfficeLightOnPerson,Blur σ=1,clean,0.48046875,False
+PixelSeal,hdr__OfficeLightOnPerson,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,Blur σ=2,clean,0.484375,False
+PixelSeal,hdr__OfficeLightOnPerson,Noise σ=5,marked,0.96484375,True
+PixelSeal,hdr__OfficeLightOnPerson,Noise σ=5,clean,0.51953125,False
+PixelSeal,hdr__OfficeLightOnPerson,Noise σ=15,marked,0.7578125,False
+PixelSeal,hdr__OfficeLightOnPerson,Noise σ=15,clean,0.4609375,False
+PixelSeal,hdr__OfficeLightOnPerson,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,Brightness +30%,clean,0.49609375,False
+PixelSeal,hdr__OfficeLightOnPerson,Contrast −30%,marked,0.99609375,True
+PixelSeal,hdr__OfficeLightOnPerson,Contrast −30%,clean,0.48828125,False
+PixelSeal,hdr__OfficeLightOnPerson,Saturation +50%,marked,0.99609375,True
+PixelSeal,hdr__OfficeLightOnPerson,Saturation +50%,clean,0.46875,False
+PixelSeal,hdr__OfficeLightOnPerson,Crop 75%,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,Crop 75%,clean,0.5,False
+PixelSeal,hdr__OfficeLightOnPerson,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,Rotate 2°,clean,0.4921875,False
+PixelSeal,hdr__OfficeLightOnPerson,Flip,marked,1.0,True
+PixelSeal,hdr__OfficeLightOnPerson,Flip,clean,0.47265625,False
+PixelSeal,hdr__aisle,None,marked,1.0,True
+PixelSeal,hdr__aisle,None,clean,0.50390625,False
+PixelSeal,hdr__aisle,JPEG 90,marked,1.0,True
+PixelSeal,hdr__aisle,JPEG 90,clean,0.5078125,False
+PixelSeal,hdr__aisle,JPEG 75,marked,1.0,True
+PixelSeal,hdr__aisle,JPEG 75,clean,0.484375,False
+PixelSeal,hdr__aisle,JPEG 50,marked,0.9921875,True
+PixelSeal,hdr__aisle,JPEG 50,clean,0.47265625,False
+PixelSeal,hdr__aisle,JPEG 30,marked,0.8828125,False
+PixelSeal,hdr__aisle,JPEG 30,clean,0.46875,False
+PixelSeal,hdr__aisle,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__aisle,Resize 0.75×,clean,0.5078125,False
+PixelSeal,hdr__aisle,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__aisle,Resize 0.5×,clean,0.49609375,False
+PixelSeal,hdr__aisle,Resize 0.25×,marked,0.984375,True
+PixelSeal,hdr__aisle,Resize 0.25×,clean,0.515625,False
+PixelSeal,hdr__aisle,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__aisle,Blur σ=1,clean,0.4921875,False
+PixelSeal,hdr__aisle,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__aisle,Blur σ=2,clean,0.48046875,False
+PixelSeal,hdr__aisle,Noise σ=5,marked,0.98046875,True
+PixelSeal,hdr__aisle,Noise σ=5,clean,0.47265625,False
+PixelSeal,hdr__aisle,Noise σ=15,marked,0.75,False
+PixelSeal,hdr__aisle,Noise σ=15,clean,0.5,False
+PixelSeal,hdr__aisle,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__aisle,Brightness +30%,clean,0.5234375,False
+PixelSeal,hdr__aisle,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__aisle,Contrast −30%,clean,0.48828125,False
+PixelSeal,hdr__aisle,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__aisle,Saturation +50%,clean,0.5,False
+PixelSeal,hdr__aisle,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__aisle,Crop 75%,clean,0.53125,False
+PixelSeal,hdr__aisle,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__aisle,Rotate 2°,clean,0.51171875,False
+PixelSeal,hdr__aisle,Flip,marked,1.0,True
+PixelSeal,hdr__aisle,Flip,clean,0.5,False
+PixelSeal,hdr__aisle2,None,marked,1.0,True
+PixelSeal,hdr__aisle2,None,clean,0.46484375,False
+PixelSeal,hdr__aisle2,JPEG 90,marked,1.0,True
+PixelSeal,hdr__aisle2,JPEG 90,clean,0.515625,False
+PixelSeal,hdr__aisle2,JPEG 75,marked,1.0,True
+PixelSeal,hdr__aisle2,JPEG 75,clean,0.49609375,False
+PixelSeal,hdr__aisle2,JPEG 50,marked,0.98046875,True
+PixelSeal,hdr__aisle2,JPEG 50,clean,0.5390625,False
+PixelSeal,hdr__aisle2,JPEG 30,marked,0.8828125,False
+PixelSeal,hdr__aisle2,JPEG 30,clean,0.5078125,False
+PixelSeal,hdr__aisle2,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__aisle2,Resize 0.75×,clean,0.4453125,False
+PixelSeal,hdr__aisle2,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__aisle2,Resize 0.5×,clean,0.4609375,False
+PixelSeal,hdr__aisle2,Resize 0.25×,marked,1.0,True
+PixelSeal,hdr__aisle2,Resize 0.25×,clean,0.4375,False
+PixelSeal,hdr__aisle2,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__aisle2,Blur σ=1,clean,0.453125,False
+PixelSeal,hdr__aisle2,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__aisle2,Blur σ=2,clean,0.4296875,False
+PixelSeal,hdr__aisle2,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__aisle2,Noise σ=5,clean,0.49609375,False
+PixelSeal,hdr__aisle2,Noise σ=15,marked,0.70703125,False
+PixelSeal,hdr__aisle2,Noise σ=15,clean,0.5078125,False
+PixelSeal,hdr__aisle2,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__aisle2,Brightness +30%,clean,0.453125,False
+PixelSeal,hdr__aisle2,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__aisle2,Contrast −30%,clean,0.5078125,False
+PixelSeal,hdr__aisle2,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__aisle2,Saturation +50%,clean,0.453125,False
+PixelSeal,hdr__aisle2,Crop 75%,marked,1.0,True
+PixelSeal,hdr__aisle2,Crop 75%,clean,0.4765625,False
+PixelSeal,hdr__aisle2,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__aisle2,Rotate 2°,clean,0.4765625,False
+PixelSeal,hdr__aisle2,Flip,marked,1.0,True
+PixelSeal,hdr__aisle2,Flip,clean,0.45703125,False
+PixelSeal,hdr__bikes,None,marked,1.0,True
+PixelSeal,hdr__bikes,None,clean,0.484375,False
+PixelSeal,hdr__bikes,JPEG 90,marked,1.0,True
+PixelSeal,hdr__bikes,JPEG 90,clean,0.45703125,False
+PixelSeal,hdr__bikes,JPEG 75,marked,0.99609375,True
+PixelSeal,hdr__bikes,JPEG 75,clean,0.484375,False
+PixelSeal,hdr__bikes,JPEG 50,marked,0.984375,True
+PixelSeal,hdr__bikes,JPEG 50,clean,0.5390625,False
+PixelSeal,hdr__bikes,JPEG 30,marked,0.9296875,True
+PixelSeal,hdr__bikes,JPEG 30,clean,0.4765625,False
+PixelSeal,hdr__bikes,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__bikes,Resize 0.75×,clean,0.48046875,False
+PixelSeal,hdr__bikes,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__bikes,Resize 0.5×,clean,0.484375,False
+PixelSeal,hdr__bikes,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__bikes,Resize 0.25×,clean,0.453125,False
+PixelSeal,hdr__bikes,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__bikes,Blur σ=1,clean,0.484375,False
+PixelSeal,hdr__bikes,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__bikes,Blur σ=2,clean,0.48046875,False
+PixelSeal,hdr__bikes,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__bikes,Noise σ=5,clean,0.49609375,False
+PixelSeal,hdr__bikes,Noise σ=15,marked,0.7734375,False
+PixelSeal,hdr__bikes,Noise σ=15,clean,0.5078125,False
+PixelSeal,hdr__bikes,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__bikes,Brightness +30%,clean,0.4765625,False
+PixelSeal,hdr__bikes,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__bikes,Contrast −30%,clean,0.51171875,False
+PixelSeal,hdr__bikes,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__bikes,Saturation +50%,clean,0.484375,False
+PixelSeal,hdr__bikes,Crop 75%,marked,1.0,True
+PixelSeal,hdr__bikes,Crop 75%,clean,0.51171875,False
+PixelSeal,hdr__bikes,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__bikes,Rotate 2°,clean,0.49609375,False
+PixelSeal,hdr__bikes,Flip,marked,1.0,True
+PixelSeal,hdr__bikes,Flip,clean,0.44921875,False
+PixelSeal,hdr__building1,None,marked,1.0,True
+PixelSeal,hdr__building1,None,clean,0.48828125,False
+PixelSeal,hdr__building1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__building1,JPEG 90,clean,0.4921875,False
+PixelSeal,hdr__building1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__building1,JPEG 75,clean,0.46875,False
+PixelSeal,hdr__building1,JPEG 50,marked,0.98046875,True
+PixelSeal,hdr__building1,JPEG 50,clean,0.46875,False
+PixelSeal,hdr__building1,JPEG 30,marked,0.890625,False
+PixelSeal,hdr__building1,JPEG 30,clean,0.4375,False
+PixelSeal,hdr__building1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__building1,Resize 0.75×,clean,0.4765625,False
+PixelSeal,hdr__building1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__building1,Resize 0.5×,clean,0.45703125,False
+PixelSeal,hdr__building1,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__building1,Resize 0.25×,clean,0.46875,False
+PixelSeal,hdr__building1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__building1,Blur σ=1,clean,0.46484375,False
+PixelSeal,hdr__building1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__building1,Blur σ=2,clean,0.44921875,False
+PixelSeal,hdr__building1,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__building1,Noise σ=5,clean,0.4765625,False
+PixelSeal,hdr__building1,Noise σ=15,marked,0.796875,False
+PixelSeal,hdr__building1,Noise σ=15,clean,0.4609375,False
+PixelSeal,hdr__building1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__building1,Brightness +30%,clean,0.49609375,False
+PixelSeal,hdr__building1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__building1,Contrast −30%,clean,0.45703125,False
+PixelSeal,hdr__building1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__building1,Saturation +50%,clean,0.50390625,False
+PixelSeal,hdr__building1,Crop 75%,marked,0.9921875,True
+PixelSeal,hdr__building1,Crop 75%,clean,0.46484375,False
+PixelSeal,hdr__building1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__building1,Rotate 2°,clean,0.51171875,False
+PixelSeal,hdr__building1,Flip,marked,1.0,True
+PixelSeal,hdr__building1,Flip,clean,0.4765625,False
+PixelSeal,hdr__buildingFront,None,marked,1.0,True
+PixelSeal,hdr__buildingFront,None,clean,0.46875,False
+PixelSeal,hdr__buildingFront,JPEG 90,marked,0.99609375,True
+PixelSeal,hdr__buildingFront,JPEG 90,clean,0.4765625,False
+PixelSeal,hdr__buildingFront,JPEG 75,marked,0.99609375,True
+PixelSeal,hdr__buildingFront,JPEG 75,clean,0.5,False
+PixelSeal,hdr__buildingFront,JPEG 50,marked,0.98046875,True
+PixelSeal,hdr__buildingFront,JPEG 50,clean,0.46875,False
+PixelSeal,hdr__buildingFront,JPEG 30,marked,0.9140625,True
+PixelSeal,hdr__buildingFront,JPEG 30,clean,0.4765625,False
+PixelSeal,hdr__buildingFront,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__buildingFront,Resize 0.75×,clean,0.4609375,False
+PixelSeal,hdr__buildingFront,Resize 0.5×,marked,0.99609375,True
+PixelSeal,hdr__buildingFront,Resize 0.5×,clean,0.4765625,False
+PixelSeal,hdr__buildingFront,Resize 0.25×,marked,0.96484375,True
+PixelSeal,hdr__buildingFront,Resize 0.25×,clean,0.55078125,False
+PixelSeal,hdr__buildingFront,Blur σ=1,marked,0.99609375,True
+PixelSeal,hdr__buildingFront,Blur σ=1,clean,0.4765625,False
+PixelSeal,hdr__buildingFront,Blur σ=2,marked,0.9921875,True
+PixelSeal,hdr__buildingFront,Blur σ=2,clean,0.48046875,False
+PixelSeal,hdr__buildingFront,Noise σ=5,marked,0.98828125,True
+PixelSeal,hdr__buildingFront,Noise σ=5,clean,0.45703125,False
+PixelSeal,hdr__buildingFront,Noise σ=15,marked,0.75390625,False
+PixelSeal,hdr__buildingFront,Noise σ=15,clean,0.43359375,False
+PixelSeal,hdr__buildingFront,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__buildingFront,Brightness +30%,clean,0.4765625,False
+PixelSeal,hdr__buildingFront,Contrast −30%,marked,0.99609375,True
+PixelSeal,hdr__buildingFront,Contrast −30%,clean,0.44921875,False
+PixelSeal,hdr__buildingFront,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__buildingFront,Saturation +50%,clean,0.46875,False
+PixelSeal,hdr__buildingFront,Crop 75%,marked,0.98828125,True
+PixelSeal,hdr__buildingFront,Crop 75%,clean,0.51953125,False
+PixelSeal,hdr__buildingFront,Rotate 2°,marked,0.99609375,True
+PixelSeal,hdr__buildingFront,Rotate 2°,clean,0.43359375,False
+PixelSeal,hdr__buildingFront,Flip,marked,1.0,True
+PixelSeal,hdr__buildingFront,Flip,clean,0.45703125,False
+PixelSeal,hdr__buildingInside,None,marked,1.0,True
+PixelSeal,hdr__buildingInside,None,clean,0.515625,False
+PixelSeal,hdr__buildingInside,JPEG 90,marked,1.0,True
+PixelSeal,hdr__buildingInside,JPEG 90,clean,0.46484375,False
+PixelSeal,hdr__buildingInside,JPEG 75,marked,1.0,True
+PixelSeal,hdr__buildingInside,JPEG 75,clean,0.49609375,False
+PixelSeal,hdr__buildingInside,JPEG 50,marked,0.93359375,True
+PixelSeal,hdr__buildingInside,JPEG 50,clean,0.484375,False
+PixelSeal,hdr__buildingInside,JPEG 30,marked,0.875,False
+PixelSeal,hdr__buildingInside,JPEG 30,clean,0.48046875,False
+PixelSeal,hdr__buildingInside,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__buildingInside,Resize 0.75×,clean,0.51171875,False
+PixelSeal,hdr__buildingInside,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__buildingInside,Resize 0.5×,clean,0.46875,False
+PixelSeal,hdr__buildingInside,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__buildingInside,Resize 0.25×,clean,0.46875,False
+PixelSeal,hdr__buildingInside,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__buildingInside,Blur σ=1,clean,0.44921875,False
+PixelSeal,hdr__buildingInside,Blur σ=2,marked,0.99609375,True
+PixelSeal,hdr__buildingInside,Blur σ=2,clean,0.48046875,False
+PixelSeal,hdr__buildingInside,Noise σ=5,marked,0.95703125,True
+PixelSeal,hdr__buildingInside,Noise σ=5,clean,0.50390625,False
+PixelSeal,hdr__buildingInside,Noise σ=15,marked,0.73046875,False
+PixelSeal,hdr__buildingInside,Noise σ=15,clean,0.46875,False
+PixelSeal,hdr__buildingInside,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__buildingInside,Brightness +30%,clean,0.50390625,False
+PixelSeal,hdr__buildingInside,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__buildingInside,Contrast −30%,clean,0.51953125,False
+PixelSeal,hdr__buildingInside,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__buildingInside,Saturation +50%,clean,0.5,False
+PixelSeal,hdr__buildingInside,Crop 75%,marked,1.0,True
+PixelSeal,hdr__buildingInside,Crop 75%,clean,0.48046875,False
+PixelSeal,hdr__buildingInside,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__buildingInside,Rotate 2°,clean,0.46484375,False
+PixelSeal,hdr__buildingInside,Flip,marked,1.0,True
+PixelSeal,hdr__buildingInside,Flip,clean,0.50390625,False
+PixelSeal,hdr__buildingInside2,None,marked,1.0,True
+PixelSeal,hdr__buildingInside2,None,clean,0.4140625,False
+PixelSeal,hdr__buildingInside2,JPEG 90,marked,0.99609375,True
+PixelSeal,hdr__buildingInside2,JPEG 90,clean,0.44921875,False
+PixelSeal,hdr__buildingInside2,JPEG 75,marked,0.99609375,True
+PixelSeal,hdr__buildingInside2,JPEG 75,clean,0.4921875,False
+PixelSeal,hdr__buildingInside2,JPEG 50,marked,0.9375,True
+PixelSeal,hdr__buildingInside2,JPEG 50,clean,0.453125,False
+PixelSeal,hdr__buildingInside2,JPEG 30,marked,0.8359375,False
+PixelSeal,hdr__buildingInside2,JPEG 30,clean,0.5078125,False
+PixelSeal,hdr__buildingInside2,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Resize 0.75×,clean,0.4375,False
+PixelSeal,hdr__buildingInside2,Resize 0.5×,marked,0.99609375,True
+PixelSeal,hdr__buildingInside2,Resize 0.5×,clean,0.453125,False
+PixelSeal,hdr__buildingInside2,Resize 0.25×,marked,0.9921875,True
+PixelSeal,hdr__buildingInside2,Resize 0.25×,clean,0.46875,False
+PixelSeal,hdr__buildingInside2,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Blur σ=1,clean,0.4765625,False
+PixelSeal,hdr__buildingInside2,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Blur σ=2,clean,0.4296875,False
+PixelSeal,hdr__buildingInside2,Noise σ=5,marked,0.96875,True
+PixelSeal,hdr__buildingInside2,Noise σ=5,clean,0.51171875,False
+PixelSeal,hdr__buildingInside2,Noise σ=15,marked,0.71875,False
+PixelSeal,hdr__buildingInside2,Noise σ=15,clean,0.52734375,False
+PixelSeal,hdr__buildingInside2,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Brightness +30%,clean,0.4296875,False
+PixelSeal,hdr__buildingInside2,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Contrast −30%,clean,0.43359375,False
+PixelSeal,hdr__buildingInside2,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Saturation +50%,clean,0.41796875,False
+PixelSeal,hdr__buildingInside2,Crop 75%,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Crop 75%,clean,0.50390625,False
+PixelSeal,hdr__buildingInside2,Rotate 2°,marked,0.99609375,True
+PixelSeal,hdr__buildingInside2,Rotate 2°,clean,0.421875,False
+PixelSeal,hdr__buildingInside2,Flip,marked,1.0,True
+PixelSeal,hdr__buildingInside2,Flip,clean,0.4375,False
+PixelSeal,hdr__buildingInside4,None,marked,1.0,True
+PixelSeal,hdr__buildingInside4,None,clean,0.5,False
+PixelSeal,hdr__buildingInside4,JPEG 90,marked,1.0,True
+PixelSeal,hdr__buildingInside4,JPEG 90,clean,0.50390625,False
+PixelSeal,hdr__buildingInside4,JPEG 75,marked,0.9921875,True
+PixelSeal,hdr__buildingInside4,JPEG 75,clean,0.5234375,False
+PixelSeal,hdr__buildingInside4,JPEG 50,marked,0.9296875,True
+PixelSeal,hdr__buildingInside4,JPEG 50,clean,0.484375,False
+PixelSeal,hdr__buildingInside4,JPEG 30,marked,0.859375,False
+PixelSeal,hdr__buildingInside4,JPEG 30,clean,0.49609375,False
+PixelSeal,hdr__buildingInside4,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Resize 0.75×,clean,0.48828125,False
+PixelSeal,hdr__buildingInside4,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Resize 0.5×,clean,0.5078125,False
+PixelSeal,hdr__buildingInside4,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__buildingInside4,Resize 0.25×,clean,0.5,False
+PixelSeal,hdr__buildingInside4,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Blur σ=1,clean,0.484375,False
+PixelSeal,hdr__buildingInside4,Blur σ=2,marked,0.99609375,True
+PixelSeal,hdr__buildingInside4,Blur σ=2,clean,0.4765625,False
+PixelSeal,hdr__buildingInside4,Noise σ=5,marked,0.94921875,True
+PixelSeal,hdr__buildingInside4,Noise σ=5,clean,0.50390625,False
+PixelSeal,hdr__buildingInside4,Noise σ=15,marked,0.67578125,False
+PixelSeal,hdr__buildingInside4,Noise σ=15,clean,0.5,False
+PixelSeal,hdr__buildingInside4,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Brightness +30%,clean,0.4921875,False
+PixelSeal,hdr__buildingInside4,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Contrast −30%,clean,0.50390625,False
+PixelSeal,hdr__buildingInside4,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Saturation +50%,clean,0.484375,False
+PixelSeal,hdr__buildingInside4,Crop 75%,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Crop 75%,clean,0.4921875,False
+PixelSeal,hdr__buildingInside4,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Rotate 2°,clean,0.5,False
+PixelSeal,hdr__buildingInside4,Flip,marked,1.0,True
+PixelSeal,hdr__buildingInside4,Flip,clean,0.484375,False
+PixelSeal,hdr__cars1,None,marked,1.0,True
+PixelSeal,hdr__cars1,None,clean,0.4453125,False
+PixelSeal,hdr__cars1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__cars1,JPEG 90,clean,0.484375,False
+PixelSeal,hdr__cars1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__cars1,JPEG 75,clean,0.515625,False
+PixelSeal,hdr__cars1,JPEG 50,marked,0.984375,True
+PixelSeal,hdr__cars1,JPEG 50,clean,0.46484375,False
+PixelSeal,hdr__cars1,JPEG 30,marked,0.89453125,False
+PixelSeal,hdr__cars1,JPEG 30,clean,0.53125,False
+PixelSeal,hdr__cars1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__cars1,Resize 0.75×,clean,0.46875,False
+PixelSeal,hdr__cars1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__cars1,Resize 0.5×,clean,0.4921875,False
+PixelSeal,hdr__cars1,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__cars1,Resize 0.25×,clean,0.4765625,False
+PixelSeal,hdr__cars1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__cars1,Blur σ=1,clean,0.48046875,False
+PixelSeal,hdr__cars1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__cars1,Blur σ=2,clean,0.45703125,False
+PixelSeal,hdr__cars1,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__cars1,Noise σ=5,clean,0.5,False
+PixelSeal,hdr__cars1,Noise σ=15,marked,0.7890625,False
+PixelSeal,hdr__cars1,Noise σ=15,clean,0.50390625,False
+PixelSeal,hdr__cars1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__cars1,Brightness +30%,clean,0.44921875,False
+PixelSeal,hdr__cars1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__cars1,Contrast −30%,clean,0.4375,False
+PixelSeal,hdr__cars1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__cars1,Saturation +50%,clean,0.4375,False
+PixelSeal,hdr__cars1,Crop 75%,marked,1.0,True
+PixelSeal,hdr__cars1,Crop 75%,clean,0.4609375,False
+PixelSeal,hdr__cars1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__cars1,Rotate 2°,clean,0.51953125,False
+PixelSeal,hdr__cars1,Flip,marked,1.0,True
+PixelSeal,hdr__cars1,Flip,clean,0.45703125,False
+PixelSeal,hdr__cars3,None,marked,1.0,True
+PixelSeal,hdr__cars3,None,clean,0.46484375,False
+PixelSeal,hdr__cars3,JPEG 90,marked,1.0,True
+PixelSeal,hdr__cars3,JPEG 90,clean,0.48046875,False
+PixelSeal,hdr__cars3,JPEG 75,marked,1.0,True
+PixelSeal,hdr__cars3,JPEG 75,clean,0.546875,False
+PixelSeal,hdr__cars3,JPEG 50,marked,0.98828125,True
+PixelSeal,hdr__cars3,JPEG 50,clean,0.51953125,False
+PixelSeal,hdr__cars3,JPEG 30,marked,0.94921875,True
+PixelSeal,hdr__cars3,JPEG 30,clean,0.546875,False
+PixelSeal,hdr__cars3,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__cars3,Resize 0.75×,clean,0.48828125,False
+PixelSeal,hdr__cars3,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__cars3,Resize 0.5×,clean,0.49609375,False
+PixelSeal,hdr__cars3,Resize 0.25×,marked,0.98046875,True
+PixelSeal,hdr__cars3,Resize 0.25×,clean,0.4921875,False
+PixelSeal,hdr__cars3,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__cars3,Blur σ=1,clean,0.5078125,False
+PixelSeal,hdr__cars3,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__cars3,Blur σ=2,clean,0.5078125,False
+PixelSeal,hdr__cars3,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__cars3,Noise σ=5,clean,0.4609375,False
+PixelSeal,hdr__cars3,Noise σ=15,marked,0.875,False
+PixelSeal,hdr__cars3,Noise σ=15,clean,0.4609375,False
+PixelSeal,hdr__cars3,Brightness +30%,marked,0.99609375,True
+PixelSeal,hdr__cars3,Brightness +30%,clean,0.52734375,False
+PixelSeal,hdr__cars3,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__cars3,Contrast −30%,clean,0.48046875,False
+PixelSeal,hdr__cars3,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__cars3,Saturation +50%,clean,0.484375,False
+PixelSeal,hdr__cars3,Crop 75%,marked,1.0,True
+PixelSeal,hdr__cars3,Crop 75%,clean,0.5078125,False
+PixelSeal,hdr__cars3,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__cars3,Rotate 2°,clean,0.53125,False
+PixelSeal,hdr__cars3,Flip,marked,1.0,True
+PixelSeal,hdr__cars3,Flip,clean,0.5,False
+PixelSeal,hdr__church1,None,marked,1.0,True
+PixelSeal,hdr__church1,None,clean,0.4453125,False
+PixelSeal,hdr__church1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__church1,JPEG 90,clean,0.453125,False
+PixelSeal,hdr__church1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__church1,JPEG 75,clean,0.44921875,False
+PixelSeal,hdr__church1,JPEG 50,marked,0.99609375,True
+PixelSeal,hdr__church1,JPEG 50,clean,0.45703125,False
+PixelSeal,hdr__church1,JPEG 30,marked,0.8828125,False
+PixelSeal,hdr__church1,JPEG 30,clean,0.5,False
+PixelSeal,hdr__church1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__church1,Resize 0.75×,clean,0.47265625,False
+PixelSeal,hdr__church1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__church1,Resize 0.5×,clean,0.4375,False
+PixelSeal,hdr__church1,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__church1,Resize 0.25×,clean,0.421875,False
+PixelSeal,hdr__church1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__church1,Blur σ=1,clean,0.4140625,False
+PixelSeal,hdr__church1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__church1,Blur σ=2,clean,0.4453125,False
+PixelSeal,hdr__church1,Noise σ=5,marked,1.0,True
+PixelSeal,hdr__church1,Noise σ=5,clean,0.45703125,False
+PixelSeal,hdr__church1,Noise σ=15,marked,0.80078125,False
+PixelSeal,hdr__church1,Noise σ=15,clean,0.48046875,False
+PixelSeal,hdr__church1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__church1,Brightness +30%,clean,0.4375,False
+PixelSeal,hdr__church1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__church1,Contrast −30%,clean,0.44921875,False
+PixelSeal,hdr__church1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__church1,Saturation +50%,clean,0.43359375,False
+PixelSeal,hdr__church1,Crop 75%,marked,1.0,True
+PixelSeal,hdr__church1,Crop 75%,clean,0.51171875,False
+PixelSeal,hdr__church1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__church1,Rotate 2°,clean,0.4765625,False
+PixelSeal,hdr__church1,Flip,marked,1.0,True
+PixelSeal,hdr__church1,Flip,clean,0.453125,False
+PixelSeal,hdr__church2_p,None,marked,1.0,True
+PixelSeal,hdr__church2_p,None,clean,0.453125,False
+PixelSeal,hdr__church2_p,JPEG 90,marked,1.0,True
+PixelSeal,hdr__church2_p,JPEG 90,clean,0.4453125,False
+PixelSeal,hdr__church2_p,JPEG 75,marked,0.9921875,True
+PixelSeal,hdr__church2_p,JPEG 75,clean,0.5,False
+PixelSeal,hdr__church2_p,JPEG 50,marked,0.9921875,True
+PixelSeal,hdr__church2_p,JPEG 50,clean,0.48046875,False
+PixelSeal,hdr__church2_p,JPEG 30,marked,0.91796875,True
+PixelSeal,hdr__church2_p,JPEG 30,clean,0.484375,False
+PixelSeal,hdr__church2_p,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__church2_p,Resize 0.75×,clean,0.47265625,False
+PixelSeal,hdr__church2_p,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__church2_p,Resize 0.5×,clean,0.5,False
+PixelSeal,hdr__church2_p,Resize 0.25×,marked,0.9765625,True
+PixelSeal,hdr__church2_p,Resize 0.25×,clean,0.484375,False
+PixelSeal,hdr__church2_p,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__church2_p,Blur σ=1,clean,0.4765625,False
+PixelSeal,hdr__church2_p,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__church2_p,Blur σ=2,clean,0.50390625,False
+PixelSeal,hdr__church2_p,Noise σ=5,marked,0.984375,True
+PixelSeal,hdr__church2_p,Noise σ=5,clean,0.4765625,False
+PixelSeal,hdr__church2_p,Noise σ=15,marked,0.81640625,False
+PixelSeal,hdr__church2_p,Noise σ=15,clean,0.48046875,False
+PixelSeal,hdr__church2_p,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__church2_p,Brightness +30%,clean,0.421875,False
+PixelSeal,hdr__church2_p,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__church2_p,Contrast −30%,clean,0.48828125,False
+PixelSeal,hdr__church2_p,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__church2_p,Saturation +50%,clean,0.453125,False
+PixelSeal,hdr__church2_p,Crop 75%,marked,1.0,True
+PixelSeal,hdr__church2_p,Crop 75%,clean,0.4765625,False
+PixelSeal,hdr__church2_p,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__church2_p,Rotate 2°,clean,0.45703125,False
+PixelSeal,hdr__church2_p,Flip,marked,1.0,True
+PixelSeal,hdr__church2_p,Flip,clean,0.4375,False
+PixelSeal,hdr__church3_p,None,marked,1.0,True
+PixelSeal,hdr__church3_p,None,clean,0.48828125,False
+PixelSeal,hdr__church3_p,JPEG 90,marked,1.0,True
+PixelSeal,hdr__church3_p,JPEG 90,clean,0.47265625,False
+PixelSeal,hdr__church3_p,JPEG 75,marked,0.99609375,True
+PixelSeal,hdr__church3_p,JPEG 75,clean,0.4921875,False
+PixelSeal,hdr__church3_p,JPEG 50,marked,0.9609375,True
+PixelSeal,hdr__church3_p,JPEG 50,clean,0.5078125,False
+PixelSeal,hdr__church3_p,JPEG 30,marked,0.859375,False
+PixelSeal,hdr__church3_p,JPEG 30,clean,0.5546875,False
+PixelSeal,hdr__church3_p,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__church3_p,Resize 0.75×,clean,0.51953125,False
+PixelSeal,hdr__church3_p,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__church3_p,Resize 0.5×,clean,0.5078125,False
+PixelSeal,hdr__church3_p,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__church3_p,Resize 0.25×,clean,0.48828125,False
+PixelSeal,hdr__church3_p,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__church3_p,Blur σ=1,clean,0.515625,False
+PixelSeal,hdr__church3_p,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__church3_p,Blur σ=2,clean,0.5078125,False
+PixelSeal,hdr__church3_p,Noise σ=5,marked,0.984375,True
+PixelSeal,hdr__church3_p,Noise σ=5,clean,0.5,False
+PixelSeal,hdr__church3_p,Noise σ=15,marked,0.5,False
+PixelSeal,hdr__church3_p,Noise σ=15,clean,0.52734375,False
+PixelSeal,hdr__church3_p,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__church3_p,Brightness +30%,clean,0.484375,False
+PixelSeal,hdr__church3_p,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__church3_p,Contrast −30%,clean,0.53125,False
+PixelSeal,hdr__church3_p,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__church3_p,Saturation +50%,clean,0.49609375,False
+PixelSeal,hdr__church3_p,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__church3_p,Crop 75%,clean,0.55078125,False
+PixelSeal,hdr__church3_p,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__church3_p,Rotate 2°,clean,0.5078125,False
+PixelSeal,hdr__church3_p,Flip,marked,1.0,True
+PixelSeal,hdr__church3_p,Flip,clean,0.53515625,False
+PixelSeal,hdr__deepShadow1,None,marked,1.0,True
+PixelSeal,hdr__deepShadow1,None,clean,0.4375,False
+PixelSeal,hdr__deepShadow1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__deepShadow1,JPEG 90,clean,0.4609375,False
+PixelSeal,hdr__deepShadow1,JPEG 75,marked,0.9921875,True
+PixelSeal,hdr__deepShadow1,JPEG 75,clean,0.46875,False
+PixelSeal,hdr__deepShadow1,JPEG 50,marked,0.98046875,True
+PixelSeal,hdr__deepShadow1,JPEG 50,clean,0.484375,False
+PixelSeal,hdr__deepShadow1,JPEG 30,marked,0.92578125,True
+PixelSeal,hdr__deepShadow1,JPEG 30,clean,0.49609375,False
+PixelSeal,hdr__deepShadow1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Resize 0.75×,clean,0.43359375,False
+PixelSeal,hdr__deepShadow1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Resize 0.5×,clean,0.46484375,False
+PixelSeal,hdr__deepShadow1,Resize 0.25×,marked,0.953125,True
+PixelSeal,hdr__deepShadow1,Resize 0.25×,clean,0.44921875,False
+PixelSeal,hdr__deepShadow1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Blur σ=1,clean,0.47265625,False
+PixelSeal,hdr__deepShadow1,Blur σ=2,marked,0.99609375,True
+PixelSeal,hdr__deepShadow1,Blur σ=2,clean,0.4453125,False
+PixelSeal,hdr__deepShadow1,Noise σ=5,marked,0.98828125,True
+PixelSeal,hdr__deepShadow1,Noise σ=5,clean,0.484375,False
+PixelSeal,hdr__deepShadow1,Noise σ=15,marked,0.83203125,False
+PixelSeal,hdr__deepShadow1,Noise σ=15,clean,0.48046875,False
+PixelSeal,hdr__deepShadow1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Brightness +30%,clean,0.43359375,False
+PixelSeal,hdr__deepShadow1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Contrast −30%,clean,0.47265625,False
+PixelSeal,hdr__deepShadow1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Saturation +50%,clean,0.43359375,False
+PixelSeal,hdr__deepShadow1,Crop 75%,marked,0.9921875,True
+PixelSeal,hdr__deepShadow1,Crop 75%,clean,0.53125,False
+PixelSeal,hdr__deepShadow1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Rotate 2°,clean,0.47265625,False
+PixelSeal,hdr__deepShadow1,Flip,marked,1.0,True
+PixelSeal,hdr__deepShadow1,Flip,clean,0.453125,False
+PixelSeal,hdr__deepShadow2,None,marked,1.0,True
+PixelSeal,hdr__deepShadow2,None,clean,0.4453125,False
+PixelSeal,hdr__deepShadow2,JPEG 90,marked,1.0,True
+PixelSeal,hdr__deepShadow2,JPEG 90,clean,0.484375,False
+PixelSeal,hdr__deepShadow2,JPEG 75,marked,1.0,True
+PixelSeal,hdr__deepShadow2,JPEG 75,clean,0.48046875,False
+PixelSeal,hdr__deepShadow2,JPEG 50,marked,0.98828125,True
+PixelSeal,hdr__deepShadow2,JPEG 50,clean,0.5390625,False
+PixelSeal,hdr__deepShadow2,JPEG 30,marked,0.91015625,True
+PixelSeal,hdr__deepShadow2,JPEG 30,clean,0.51953125,False
+PixelSeal,hdr__deepShadow2,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Resize 0.75×,clean,0.45703125,False
+PixelSeal,hdr__deepShadow2,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Resize 0.5×,clean,0.45703125,False
+PixelSeal,hdr__deepShadow2,Resize 0.25×,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Resize 0.25×,clean,0.48828125,False
+PixelSeal,hdr__deepShadow2,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Blur σ=1,clean,0.46484375,False
+PixelSeal,hdr__deepShadow2,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Blur σ=2,clean,0.51171875,False
+PixelSeal,hdr__deepShadow2,Noise σ=5,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Noise σ=5,clean,0.47265625,False
+PixelSeal,hdr__deepShadow2,Noise σ=15,marked,0.80078125,False
+PixelSeal,hdr__deepShadow2,Noise σ=15,clean,0.4453125,False
+PixelSeal,hdr__deepShadow2,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Brightness +30%,clean,0.4765625,False
+PixelSeal,hdr__deepShadow2,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Contrast −30%,clean,0.45703125,False
+PixelSeal,hdr__deepShadow2,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Saturation +50%,clean,0.44921875,False
+PixelSeal,hdr__deepShadow2,Crop 75%,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Crop 75%,clean,0.515625,False
+PixelSeal,hdr__deepShadow2,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Rotate 2°,clean,0.51171875,False
+PixelSeal,hdr__deepShadow2,Flip,marked,1.0,True
+PixelSeal,hdr__deepShadow2,Flip,clean,0.4609375,False
+PixelSeal,hdr__deepShadowPerson,None,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,None,clean,0.453125,False
+PixelSeal,hdr__deepShadowPerson,JPEG 90,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,JPEG 90,clean,0.5234375,False
+PixelSeal,hdr__deepShadowPerson,JPEG 75,marked,0.99609375,True
+PixelSeal,hdr__deepShadowPerson,JPEG 75,clean,0.54296875,False
+PixelSeal,hdr__deepShadowPerson,JPEG 50,marked,0.953125,True
+PixelSeal,hdr__deepShadowPerson,JPEG 50,clean,0.45703125,False
+PixelSeal,hdr__deepShadowPerson,JPEG 30,marked,0.82421875,False
+PixelSeal,hdr__deepShadowPerson,JPEG 30,clean,0.4765625,False
+PixelSeal,hdr__deepShadowPerson,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Resize 0.75×,clean,0.5,False
+PixelSeal,hdr__deepShadowPerson,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Resize 0.5×,clean,0.4609375,False
+PixelSeal,hdr__deepShadowPerson,Resize 0.25×,marked,0.9765625,True
+PixelSeal,hdr__deepShadowPerson,Resize 0.25×,clean,0.4765625,False
+PixelSeal,hdr__deepShadowPerson,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Blur σ=1,clean,0.46484375,False
+PixelSeal,hdr__deepShadowPerson,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Blur σ=2,clean,0.49609375,False
+PixelSeal,hdr__deepShadowPerson,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__deepShadowPerson,Noise σ=5,clean,0.4921875,False
+PixelSeal,hdr__deepShadowPerson,Noise σ=15,marked,0.7265625,False
+PixelSeal,hdr__deepShadowPerson,Noise σ=15,clean,0.49609375,False
+PixelSeal,hdr__deepShadowPerson,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Brightness +30%,clean,0.4453125,False
+PixelSeal,hdr__deepShadowPerson,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Contrast −30%,clean,0.546875,False
+PixelSeal,hdr__deepShadowPerson,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Saturation +50%,clean,0.5234375,False
+PixelSeal,hdr__deepShadowPerson,Crop 75%,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Crop 75%,clean,0.49609375,False
+PixelSeal,hdr__deepShadowPerson,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Rotate 2°,clean,0.48828125,False
+PixelSeal,hdr__deepShadowPerson,Flip,marked,1.0,True
+PixelSeal,hdr__deepShadowPerson,Flip,clean,0.4765625,False
+PixelSeal,hdr__flower1,None,marked,1.0,True
+PixelSeal,hdr__flower1,None,clean,0.48828125,False
+PixelSeal,hdr__flower1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__flower1,JPEG 90,clean,0.48828125,False
+PixelSeal,hdr__flower1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__flower1,JPEG 75,clean,0.53125,False
+PixelSeal,hdr__flower1,JPEG 50,marked,0.98828125,True
+PixelSeal,hdr__flower1,JPEG 50,clean,0.50390625,False
+PixelSeal,hdr__flower1,JPEG 30,marked,0.91015625,True
+PixelSeal,hdr__flower1,JPEG 30,clean,0.47265625,False
+PixelSeal,hdr__flower1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__flower1,Resize 0.75×,clean,0.484375,False
+PixelSeal,hdr__flower1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__flower1,Resize 0.5×,clean,0.50390625,False
+PixelSeal,hdr__flower1,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__flower1,Resize 0.25×,clean,0.484375,False
+PixelSeal,hdr__flower1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__flower1,Blur σ=1,clean,0.5234375,False
+PixelSeal,hdr__flower1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__flower1,Blur σ=2,clean,0.515625,False
+PixelSeal,hdr__flower1,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__flower1,Noise σ=5,clean,0.4921875,False
+PixelSeal,hdr__flower1,Noise σ=15,marked,0.76171875,False
+PixelSeal,hdr__flower1,Noise σ=15,clean,0.50390625,False
+PixelSeal,hdr__flower1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__flower1,Brightness +30%,clean,0.47265625,False
+PixelSeal,hdr__flower1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__flower1,Contrast −30%,clean,0.48828125,False
+PixelSeal,hdr__flower1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__flower1,Saturation +50%,clean,0.484375,False
+PixelSeal,hdr__flower1,Crop 75%,marked,1.0,True
+PixelSeal,hdr__flower1,Crop 75%,clean,0.4140625,False
+PixelSeal,hdr__flower1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__flower1,Rotate 2°,clean,0.45703125,False
+PixelSeal,hdr__flower1,Flip,marked,1.0,True
+PixelSeal,hdr__flower1,Flip,clean,0.4765625,False
+PixelSeal,hdr__glare1,None,marked,1.0,True
+PixelSeal,hdr__glare1,None,clean,0.515625,False
+PixelSeal,hdr__glare1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__glare1,JPEG 90,clean,0.51953125,False
+PixelSeal,hdr__glare1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__glare1,JPEG 75,clean,0.4921875,False
+PixelSeal,hdr__glare1,JPEG 50,marked,0.984375,True
+PixelSeal,hdr__glare1,JPEG 50,clean,0.47265625,False
+PixelSeal,hdr__glare1,JPEG 30,marked,0.89453125,False
+PixelSeal,hdr__glare1,JPEG 30,clean,0.4921875,False
+PixelSeal,hdr__glare1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__glare1,Resize 0.75×,clean,0.44921875,False
+PixelSeal,hdr__glare1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__glare1,Resize 0.5×,clean,0.46875,False
+PixelSeal,hdr__glare1,Resize 0.25×,marked,0.97265625,True
+PixelSeal,hdr__glare1,Resize 0.25×,clean,0.4921875,False
+PixelSeal,hdr__glare1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__glare1,Blur σ=1,clean,0.4765625,False
+PixelSeal,hdr__glare1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__glare1,Blur σ=2,clean,0.47265625,False
+PixelSeal,hdr__glare1,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__glare1,Noise σ=5,clean,0.49609375,False
+PixelSeal,hdr__glare1,Noise σ=15,marked,0.7890625,False
+PixelSeal,hdr__glare1,Noise σ=15,clean,0.484375,False
+PixelSeal,hdr__glare1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__glare1,Brightness +30%,clean,0.4609375,False
+PixelSeal,hdr__glare1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__glare1,Contrast −30%,clean,0.46875,False
+PixelSeal,hdr__glare1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__glare1,Saturation +50%,clean,0.51953125,False
+PixelSeal,hdr__glare1,Crop 75%,marked,0.9921875,True
+PixelSeal,hdr__glare1,Crop 75%,clean,0.546875,False
+PixelSeal,hdr__glare1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__glare1,Rotate 2°,clean,0.4765625,False
+PixelSeal,hdr__glare1,Flip,marked,1.0,True
+PixelSeal,hdr__glare1,Flip,clean,0.45703125,False
+PixelSeal,hdr__hallway1,None,marked,1.0,True
+PixelSeal,hdr__hallway1,None,clean,0.48828125,False
+PixelSeal,hdr__hallway1,JPEG 90,marked,0.99609375,True
+PixelSeal,hdr__hallway1,JPEG 90,clean,0.48046875,False
+PixelSeal,hdr__hallway1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__hallway1,JPEG 75,clean,0.4609375,False
+PixelSeal,hdr__hallway1,JPEG 50,marked,0.96484375,True
+PixelSeal,hdr__hallway1,JPEG 50,clean,0.5078125,False
+PixelSeal,hdr__hallway1,JPEG 30,marked,0.87109375,False
+PixelSeal,hdr__hallway1,JPEG 30,clean,0.46875,False
+PixelSeal,hdr__hallway1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__hallway1,Resize 0.75×,clean,0.48046875,False
+PixelSeal,hdr__hallway1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__hallway1,Resize 0.5×,clean,0.515625,False
+PixelSeal,hdr__hallway1,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__hallway1,Resize 0.25×,clean,0.546875,False
+PixelSeal,hdr__hallway1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__hallway1,Blur σ=1,clean,0.4921875,False
+PixelSeal,hdr__hallway1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__hallway1,Blur σ=2,clean,0.51953125,False
+PixelSeal,hdr__hallway1,Noise σ=5,marked,0.984375,True
+PixelSeal,hdr__hallway1,Noise σ=5,clean,0.48046875,False
+PixelSeal,hdr__hallway1,Noise σ=15,marked,0.75390625,False
+PixelSeal,hdr__hallway1,Noise σ=15,clean,0.44140625,False
+PixelSeal,hdr__hallway1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__hallway1,Brightness +30%,clean,0.51171875,False
+PixelSeal,hdr__hallway1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__hallway1,Contrast −30%,clean,0.484375,False
+PixelSeal,hdr__hallway1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__hallway1,Saturation +50%,clean,0.5,False
+PixelSeal,hdr__hallway1,Crop 75%,marked,1.0,True
+PixelSeal,hdr__hallway1,Crop 75%,clean,0.52734375,False
+PixelSeal,hdr__hallway1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__hallway1,Rotate 2°,clean,0.55078125,False
+PixelSeal,hdr__hallway1,Flip,marked,1.0,True
+PixelSeal,hdr__hallway1,Flip,clean,0.5,False
+PixelSeal,hdr__office1,None,marked,1.0,True
+PixelSeal,hdr__office1,None,clean,0.49609375,False
+PixelSeal,hdr__office1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__office1,JPEG 90,clean,0.453125,False
+PixelSeal,hdr__office1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__office1,JPEG 75,clean,0.47265625,False
+PixelSeal,hdr__office1,JPEG 50,marked,0.9765625,True
+PixelSeal,hdr__office1,JPEG 50,clean,0.4609375,False
+PixelSeal,hdr__office1,JPEG 30,marked,0.88671875,False
+PixelSeal,hdr__office1,JPEG 30,clean,0.58203125,False
+PixelSeal,hdr__office1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__office1,Resize 0.75×,clean,0.57421875,False
+PixelSeal,hdr__office1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__office1,Resize 0.5×,clean,0.515625,False
+PixelSeal,hdr__office1,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__office1,Resize 0.25×,clean,0.50390625,False
+PixelSeal,hdr__office1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__office1,Blur σ=1,clean,0.51171875,False
+PixelSeal,hdr__office1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__office1,Blur σ=2,clean,0.5,False
+PixelSeal,hdr__office1,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__office1,Noise σ=5,clean,0.48828125,False
+PixelSeal,hdr__office1,Noise σ=15,marked,0.8046875,False
+PixelSeal,hdr__office1,Noise σ=15,clean,0.5078125,False
+PixelSeal,hdr__office1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__office1,Brightness +30%,clean,0.46484375,False
+PixelSeal,hdr__office1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__office1,Contrast −30%,clean,0.515625,False
+PixelSeal,hdr__office1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__office1,Saturation +50%,clean,0.48046875,False
+PixelSeal,hdr__office1,Crop 75%,marked,1.0,True
+PixelSeal,hdr__office1,Crop 75%,clean,0.5078125,False
+PixelSeal,hdr__office1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__office1,Rotate 2°,clean,0.50390625,False
+PixelSeal,hdr__office1,Flip,marked,1.0,True
+PixelSeal,hdr__office1,Flip,clean,0.52734375,False
+PixelSeal,hdr__parkingStructure,None,marked,1.0,True
+PixelSeal,hdr__parkingStructure,None,clean,0.47265625,False
+PixelSeal,hdr__parkingStructure,JPEG 90,marked,1.0,True
+PixelSeal,hdr__parkingStructure,JPEG 90,clean,0.47265625,False
+PixelSeal,hdr__parkingStructure,JPEG 75,marked,1.0,True
+PixelSeal,hdr__parkingStructure,JPEG 75,clean,0.4921875,False
+PixelSeal,hdr__parkingStructure,JPEG 50,marked,0.984375,True
+PixelSeal,hdr__parkingStructure,JPEG 50,clean,0.5234375,False
+PixelSeal,hdr__parkingStructure,JPEG 30,marked,0.875,False
+PixelSeal,hdr__parkingStructure,JPEG 30,clean,0.51953125,False
+PixelSeal,hdr__parkingStructure,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Resize 0.75×,clean,0.54296875,False
+PixelSeal,hdr__parkingStructure,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Resize 0.5×,clean,0.52734375,False
+PixelSeal,hdr__parkingStructure,Resize 0.25×,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Resize 0.25×,clean,0.4765625,False
+PixelSeal,hdr__parkingStructure,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Blur σ=1,clean,0.46875,False
+PixelSeal,hdr__parkingStructure,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Blur σ=2,clean,0.4609375,False
+PixelSeal,hdr__parkingStructure,Noise σ=5,marked,0.9765625,True
+PixelSeal,hdr__parkingStructure,Noise σ=5,clean,0.48828125,False
+PixelSeal,hdr__parkingStructure,Noise σ=15,marked,0.64453125,False
+PixelSeal,hdr__parkingStructure,Noise σ=15,clean,0.44921875,False
+PixelSeal,hdr__parkingStructure,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Brightness +30%,clean,0.48046875,False
+PixelSeal,hdr__parkingStructure,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Contrast −30%,clean,0.49609375,False
+PixelSeal,hdr__parkingStructure,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Saturation +50%,clean,0.50390625,False
+PixelSeal,hdr__parkingStructure,Crop 75%,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Crop 75%,clean,0.5234375,False
+PixelSeal,hdr__parkingStructure,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Rotate 2°,clean,0.53125,False
+PixelSeal,hdr__parkingStructure,Flip,marked,1.0,True
+PixelSeal,hdr__parkingStructure,Flip,clean,0.4765625,False
+PixelSeal,hdr__pool,None,marked,1.0,True
+PixelSeal,hdr__pool,None,clean,0.46484375,False
+PixelSeal,hdr__pool,JPEG 90,marked,0.99609375,True
+PixelSeal,hdr__pool,JPEG 90,clean,0.53125,False
+PixelSeal,hdr__pool,JPEG 75,marked,1.0,True
+PixelSeal,hdr__pool,JPEG 75,clean,0.48046875,False
+PixelSeal,hdr__pool,JPEG 50,marked,0.9765625,True
+PixelSeal,hdr__pool,JPEG 50,clean,0.46875,False
+PixelSeal,hdr__pool,JPEG 30,marked,0.87109375,False
+PixelSeal,hdr__pool,JPEG 30,clean,0.515625,False
+PixelSeal,hdr__pool,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__pool,Resize 0.75×,clean,0.48828125,False
+PixelSeal,hdr__pool,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__pool,Resize 0.5×,clean,0.54296875,False
+PixelSeal,hdr__pool,Resize 0.25×,marked,0.9765625,True
+PixelSeal,hdr__pool,Resize 0.25×,clean,0.5,False
+PixelSeal,hdr__pool,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__pool,Blur σ=1,clean,0.4609375,False
+PixelSeal,hdr__pool,Blur σ=2,marked,0.99609375,True
+PixelSeal,hdr__pool,Blur σ=2,clean,0.46875,False
+PixelSeal,hdr__pool,Noise σ=5,marked,0.97265625,True
+PixelSeal,hdr__pool,Noise σ=5,clean,0.45703125,False
+PixelSeal,hdr__pool,Noise σ=15,marked,0.78125,False
+PixelSeal,hdr__pool,Noise σ=15,clean,0.46875,False
+PixelSeal,hdr__pool,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__pool,Brightness +30%,clean,0.50390625,False
+PixelSeal,hdr__pool,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__pool,Contrast −30%,clean,0.4453125,False
+PixelSeal,hdr__pool,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__pool,Saturation +50%,clean,0.48828125,False
+PixelSeal,hdr__pool,Crop 75%,marked,0.9921875,True
+PixelSeal,hdr__pool,Crop 75%,clean,0.55078125,False
+PixelSeal,hdr__pool,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__pool,Rotate 2°,clean,0.46484375,False
+PixelSeal,hdr__pool,Flip,marked,1.0,True
+PixelSeal,hdr__pool,Flip,clean,0.46875,False
+PixelSeal,hdr__sculpture1,None,marked,1.0,True
+PixelSeal,hdr__sculpture1,None,clean,0.4765625,False
+PixelSeal,hdr__sculpture1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__sculpture1,JPEG 90,clean,0.48046875,False
+PixelSeal,hdr__sculpture1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__sculpture1,JPEG 75,clean,0.46484375,False
+PixelSeal,hdr__sculpture1,JPEG 50,marked,0.96484375,True
+PixelSeal,hdr__sculpture1,JPEG 50,clean,0.44921875,False
+PixelSeal,hdr__sculpture1,JPEG 30,marked,0.83203125,False
+PixelSeal,hdr__sculpture1,JPEG 30,clean,0.48828125,False
+PixelSeal,hdr__sculpture1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__sculpture1,Resize 0.75×,clean,0.46875,False
+PixelSeal,hdr__sculpture1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__sculpture1,Resize 0.5×,clean,0.48828125,False
+PixelSeal,hdr__sculpture1,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__sculpture1,Resize 0.25×,clean,0.5078125,False
+PixelSeal,hdr__sculpture1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__sculpture1,Blur σ=1,clean,0.4765625,False
+PixelSeal,hdr__sculpture1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__sculpture1,Blur σ=2,clean,0.484375,False
+PixelSeal,hdr__sculpture1,Noise σ=5,marked,0.984375,True
+PixelSeal,hdr__sculpture1,Noise σ=5,clean,0.453125,False
+PixelSeal,hdr__sculpture1,Noise σ=15,marked,0.73046875,False
+PixelSeal,hdr__sculpture1,Noise σ=15,clean,0.43359375,False
+PixelSeal,hdr__sculpture1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__sculpture1,Brightness +30%,clean,0.4765625,False
+PixelSeal,hdr__sculpture1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__sculpture1,Contrast −30%,clean,0.484375,False
+PixelSeal,hdr__sculpture1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__sculpture1,Saturation +50%,clean,0.4921875,False
+PixelSeal,hdr__sculpture1,Crop 75%,marked,1.0,True
+PixelSeal,hdr__sculpture1,Crop 75%,clean,0.5,False
+PixelSeal,hdr__sculpture1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__sculpture1,Rotate 2°,clean,0.49609375,False
+PixelSeal,hdr__sculpture1,Flip,marked,1.0,True
+PixelSeal,hdr__sculpture1,Flip,clean,0.47265625,False
+PixelSeal,hdr__shadow1,None,marked,1.0,True
+PixelSeal,hdr__shadow1,None,clean,0.39453125,False
+PixelSeal,hdr__shadow1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__shadow1,JPEG 90,clean,0.3984375,False
+PixelSeal,hdr__shadow1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__shadow1,JPEG 75,clean,0.41015625,False
+PixelSeal,hdr__shadow1,JPEG 50,marked,0.97265625,True
+PixelSeal,hdr__shadow1,JPEG 50,clean,0.44921875,False
+PixelSeal,hdr__shadow1,JPEG 30,marked,0.890625,False
+PixelSeal,hdr__shadow1,JPEG 30,clean,0.44921875,False
+PixelSeal,hdr__shadow1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__shadow1,Resize 0.75×,clean,0.43359375,False
+PixelSeal,hdr__shadow1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__shadow1,Resize 0.5×,clean,0.40625,False
+PixelSeal,hdr__shadow1,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__shadow1,Resize 0.25×,clean,0.38671875,False
+PixelSeal,hdr__shadow1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__shadow1,Blur σ=1,clean,0.3984375,False
+PixelSeal,hdr__shadow1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__shadow1,Blur σ=2,clean,0.40234375,False
+PixelSeal,hdr__shadow1,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__shadow1,Noise σ=5,clean,0.40234375,False
+PixelSeal,hdr__shadow1,Noise σ=15,marked,0.77734375,False
+PixelSeal,hdr__shadow1,Noise σ=15,clean,0.4375,False
+PixelSeal,hdr__shadow1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__shadow1,Brightness +30%,clean,0.41015625,False
+PixelSeal,hdr__shadow1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__shadow1,Contrast −30%,clean,0.4140625,False
+PixelSeal,hdr__shadow1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__shadow1,Saturation +50%,clean,0.39453125,False
+PixelSeal,hdr__shadow1,Crop 75%,marked,1.0,True
+PixelSeal,hdr__shadow1,Crop 75%,clean,0.4375,False
+PixelSeal,hdr__shadow1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__shadow1,Rotate 2°,clean,0.38671875,False
+PixelSeal,hdr__shadow1,Flip,marked,1.0,True
+PixelSeal,hdr__shadow1,Flip,clean,0.40234375,False
+PixelSeal,hdr__shadow2,None,marked,1.0,True
+PixelSeal,hdr__shadow2,None,clean,0.4765625,False
+PixelSeal,hdr__shadow2,JPEG 90,marked,1.0,True
+PixelSeal,hdr__shadow2,JPEG 90,clean,0.4921875,False
+PixelSeal,hdr__shadow2,JPEG 75,marked,0.99609375,True
+PixelSeal,hdr__shadow2,JPEG 75,clean,0.50390625,False
+PixelSeal,hdr__shadow2,JPEG 50,marked,0.94921875,True
+PixelSeal,hdr__shadow2,JPEG 50,clean,0.51171875,False
+PixelSeal,hdr__shadow2,JPEG 30,marked,0.86328125,False
+PixelSeal,hdr__shadow2,JPEG 30,clean,0.48046875,False
+PixelSeal,hdr__shadow2,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__shadow2,Resize 0.75×,clean,0.4921875,False
+PixelSeal,hdr__shadow2,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__shadow2,Resize 0.5×,clean,0.47265625,False
+PixelSeal,hdr__shadow2,Resize 0.25×,marked,1.0,True
+PixelSeal,hdr__shadow2,Resize 0.25×,clean,0.5,False
+PixelSeal,hdr__shadow2,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__shadow2,Blur σ=1,clean,0.49609375,False
+PixelSeal,hdr__shadow2,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__shadow2,Blur σ=2,clean,0.4921875,False
+PixelSeal,hdr__shadow2,Noise σ=5,marked,0.9765625,True
+PixelSeal,hdr__shadow2,Noise σ=5,clean,0.50390625,False
+PixelSeal,hdr__shadow2,Noise σ=15,marked,0.6953125,False
+PixelSeal,hdr__shadow2,Noise σ=15,clean,0.45703125,False
+PixelSeal,hdr__shadow2,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__shadow2,Brightness +30%,clean,0.50390625,False
+PixelSeal,hdr__shadow2,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__shadow2,Contrast −30%,clean,0.4765625,False
+PixelSeal,hdr__shadow2,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__shadow2,Saturation +50%,clean,0.4921875,False
+PixelSeal,hdr__shadow2,Crop 75%,marked,1.0,True
+PixelSeal,hdr__shadow2,Crop 75%,clean,0.51171875,False
+PixelSeal,hdr__shadow2,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__shadow2,Rotate 2°,clean,0.484375,False
+PixelSeal,hdr__shadow2,Flip,marked,1.0,True
+PixelSeal,hdr__shadow2,Flip,clean,0.48828125,False
+PixelSeal,hdr__shadow3,None,marked,1.0,True
+PixelSeal,hdr__shadow3,None,clean,0.46875,False
+PixelSeal,hdr__shadow3,JPEG 90,marked,1.0,True
+PixelSeal,hdr__shadow3,JPEG 90,clean,0.484375,False
+PixelSeal,hdr__shadow3,JPEG 75,marked,1.0,True
+PixelSeal,hdr__shadow3,JPEG 75,clean,0.46484375,False
+PixelSeal,hdr__shadow3,JPEG 50,marked,0.96484375,True
+PixelSeal,hdr__shadow3,JPEG 50,clean,0.5078125,False
+PixelSeal,hdr__shadow3,JPEG 30,marked,0.88671875,False
+PixelSeal,hdr__shadow3,JPEG 30,clean,0.47265625,False
+PixelSeal,hdr__shadow3,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__shadow3,Resize 0.75×,clean,0.4765625,False
+PixelSeal,hdr__shadow3,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__shadow3,Resize 0.5×,clean,0.46484375,False
+PixelSeal,hdr__shadow3,Resize 0.25×,marked,0.984375,True
+PixelSeal,hdr__shadow3,Resize 0.25×,clean,0.4296875,False
+PixelSeal,hdr__shadow3,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__shadow3,Blur σ=1,clean,0.47265625,False
+PixelSeal,hdr__shadow3,Blur σ=2,marked,0.99609375,True
+PixelSeal,hdr__shadow3,Blur σ=2,clean,0.5,False
+PixelSeal,hdr__shadow3,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__shadow3,Noise σ=5,clean,0.4609375,False
+PixelSeal,hdr__shadow3,Noise σ=15,marked,0.73046875,False
+PixelSeal,hdr__shadow3,Noise σ=15,clean,0.4921875,False
+PixelSeal,hdr__shadow3,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__shadow3,Brightness +30%,clean,0.4609375,False
+PixelSeal,hdr__shadow3,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__shadow3,Contrast −30%,clean,0.44921875,False
+PixelSeal,hdr__shadow3,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__shadow3,Saturation +50%,clean,0.48046875,False
+PixelSeal,hdr__shadow3,Crop 75%,marked,1.0,True
+PixelSeal,hdr__shadow3,Crop 75%,clean,0.546875,False
+PixelSeal,hdr__shadow3,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__shadow3,Rotate 2°,clean,0.50390625,False
+PixelSeal,hdr__shadow3,Flip,marked,1.0,True
+PixelSeal,hdr__shadow3,Flip,clean,0.46875,False
+PixelSeal,hdr__shadow5_1p,None,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,None,clean,0.4765625,False
+PixelSeal,hdr__shadow5_1p,JPEG 90,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,JPEG 90,clean,0.484375,False
+PixelSeal,hdr__shadow5_1p,JPEG 75,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,JPEG 75,clean,0.484375,False
+PixelSeal,hdr__shadow5_1p,JPEG 50,marked,0.9765625,True
+PixelSeal,hdr__shadow5_1p,JPEG 50,clean,0.44140625,False
+PixelSeal,hdr__shadow5_1p,JPEG 30,marked,0.87890625,False
+PixelSeal,hdr__shadow5_1p,JPEG 30,clean,0.48046875,False
+PixelSeal,hdr__shadow5_1p,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Resize 0.75×,clean,0.4765625,False
+PixelSeal,hdr__shadow5_1p,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Resize 0.5×,clean,0.46875,False
+PixelSeal,hdr__shadow5_1p,Resize 0.25×,marked,0.98046875,True
+PixelSeal,hdr__shadow5_1p,Resize 0.25×,clean,0.48828125,False
+PixelSeal,hdr__shadow5_1p,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Blur σ=1,clean,0.453125,False
+PixelSeal,hdr__shadow5_1p,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Blur σ=2,clean,0.453125,False
+PixelSeal,hdr__shadow5_1p,Noise σ=5,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Noise σ=5,clean,0.50390625,False
+PixelSeal,hdr__shadow5_1p,Noise σ=15,marked,0.79296875,False
+PixelSeal,hdr__shadow5_1p,Noise σ=15,clean,0.47265625,False
+PixelSeal,hdr__shadow5_1p,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Brightness +30%,clean,0.47265625,False
+PixelSeal,hdr__shadow5_1p,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Contrast −30%,clean,0.46875,False
+PixelSeal,hdr__shadow5_1p,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Saturation +50%,clean,0.4765625,False
+PixelSeal,hdr__shadow5_1p,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__shadow5_1p,Crop 75%,clean,0.5703125,False
+PixelSeal,hdr__shadow5_1p,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Rotate 2°,clean,0.4609375,False
+PixelSeal,hdr__shadow5_1p,Flip,marked,1.0,True
+PixelSeal,hdr__shadow5_1p,Flip,clean,0.4609375,False
+PixelSeal,hdr__stone1,None,marked,1.0,True
+PixelSeal,hdr__stone1,None,clean,0.4453125,False
+PixelSeal,hdr__stone1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__stone1,JPEG 90,clean,0.421875,False
+PixelSeal,hdr__stone1,JPEG 75,marked,1.0,True
+PixelSeal,hdr__stone1,JPEG 75,clean,0.484375,False
+PixelSeal,hdr__stone1,JPEG 50,marked,0.99609375,True
+PixelSeal,hdr__stone1,JPEG 50,clean,0.52734375,False
+PixelSeal,hdr__stone1,JPEG 30,marked,0.96484375,True
+PixelSeal,hdr__stone1,JPEG 30,clean,0.52734375,False
+PixelSeal,hdr__stone1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__stone1,Resize 0.75×,clean,0.4765625,False
+PixelSeal,hdr__stone1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__stone1,Resize 0.5×,clean,0.515625,False
+PixelSeal,hdr__stone1,Resize 0.25×,marked,0.9765625,True
+PixelSeal,hdr__stone1,Resize 0.25×,clean,0.4765625,False
+PixelSeal,hdr__stone1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__stone1,Blur σ=1,clean,0.5078125,False
+PixelSeal,hdr__stone1,Blur σ=2,marked,0.99609375,True
+PixelSeal,hdr__stone1,Blur σ=2,clean,0.46875,False
+PixelSeal,hdr__stone1,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__stone1,Noise σ=5,clean,0.5,False
+PixelSeal,hdr__stone1,Noise σ=15,marked,0.90234375,True
+PixelSeal,hdr__stone1,Noise σ=15,clean,0.515625,False
+PixelSeal,hdr__stone1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__stone1,Brightness +30%,clean,0.4453125,False
+PixelSeal,hdr__stone1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__stone1,Contrast −30%,clean,0.42578125,False
+PixelSeal,hdr__stone1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__stone1,Saturation +50%,clean,0.44921875,False
+PixelSeal,hdr__stone1,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__stone1,Crop 75%,clean,0.5,False
+PixelSeal,hdr__stone1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__stone1,Rotate 2°,clean,0.47265625,False
+PixelSeal,hdr__stone1,Flip,marked,1.0,True
+PixelSeal,hdr__stone1,Flip,clean,0.44921875,False
+PixelSeal,hdr__stone2,None,marked,1.0,True
+PixelSeal,hdr__stone2,None,clean,0.5078125,False
+PixelSeal,hdr__stone2,JPEG 90,marked,1.0,True
+PixelSeal,hdr__stone2,JPEG 90,clean,0.50390625,False
+PixelSeal,hdr__stone2,JPEG 75,marked,1.0,True
+PixelSeal,hdr__stone2,JPEG 75,clean,0.4765625,False
+PixelSeal,hdr__stone2,JPEG 50,marked,0.98828125,True
+PixelSeal,hdr__stone2,JPEG 50,clean,0.50390625,False
+PixelSeal,hdr__stone2,JPEG 30,marked,0.921875,True
+PixelSeal,hdr__stone2,JPEG 30,clean,0.484375,False
+PixelSeal,hdr__stone2,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__stone2,Resize 0.75×,clean,0.5,False
+PixelSeal,hdr__stone2,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__stone2,Resize 0.5×,clean,0.49609375,False
+PixelSeal,hdr__stone2,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__stone2,Resize 0.25×,clean,0.43359375,False
+PixelSeal,hdr__stone2,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__stone2,Blur σ=1,clean,0.52734375,False
+PixelSeal,hdr__stone2,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__stone2,Blur σ=2,clean,0.53515625,False
+PixelSeal,hdr__stone2,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__stone2,Noise σ=5,clean,0.5,False
+PixelSeal,hdr__stone2,Noise σ=15,marked,0.77734375,False
+PixelSeal,hdr__stone2,Noise σ=15,clean,0.55078125,False
+PixelSeal,hdr__stone2,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__stone2,Brightness +30%,clean,0.51171875,False
+PixelSeal,hdr__stone2,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__stone2,Contrast −30%,clean,0.51171875,False
+PixelSeal,hdr__stone2,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__stone2,Saturation +50%,clean,0.515625,False
+PixelSeal,hdr__stone2,Crop 75%,marked,1.0,True
+PixelSeal,hdr__stone2,Crop 75%,clean,0.4921875,False
+PixelSeal,hdr__stone2,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__stone2,Rotate 2°,clean,0.53515625,False
+PixelSeal,hdr__stone2,Flip,marked,1.0,True
+PixelSeal,hdr__stone2,Flip,clean,0.51953125,False
+PixelSeal,hdr__stone3,None,marked,1.0,True
+PixelSeal,hdr__stone3,None,clean,0.49609375,False
+PixelSeal,hdr__stone3,JPEG 90,marked,1.0,True
+PixelSeal,hdr__stone3,JPEG 90,clean,0.52734375,False
+PixelSeal,hdr__stone3,JPEG 75,marked,1.0,True
+PixelSeal,hdr__stone3,JPEG 75,clean,0.4921875,False
+PixelSeal,hdr__stone3,JPEG 50,marked,0.98046875,True
+PixelSeal,hdr__stone3,JPEG 50,clean,0.47265625,False
+PixelSeal,hdr__stone3,JPEG 30,marked,0.9296875,True
+PixelSeal,hdr__stone3,JPEG 30,clean,0.46484375,False
+PixelSeal,hdr__stone3,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__stone3,Resize 0.75×,clean,0.46484375,False
+PixelSeal,hdr__stone3,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__stone3,Resize 0.5×,clean,0.4765625,False
+PixelSeal,hdr__stone3,Resize 0.25×,marked,0.9765625,True
+PixelSeal,hdr__stone3,Resize 0.25×,clean,0.421875,False
+PixelSeal,hdr__stone3,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__stone3,Blur σ=1,clean,0.4921875,False
+PixelSeal,hdr__stone3,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__stone3,Blur σ=2,clean,0.46484375,False
+PixelSeal,hdr__stone3,Noise σ=5,marked,1.0,True
+PixelSeal,hdr__stone3,Noise σ=5,clean,0.46875,False
+PixelSeal,hdr__stone3,Noise σ=15,marked,0.83984375,False
+PixelSeal,hdr__stone3,Noise σ=15,clean,0.453125,False
+PixelSeal,hdr__stone3,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__stone3,Brightness +30%,clean,0.4765625,False
+PixelSeal,hdr__stone3,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__stone3,Contrast −30%,clean,0.4765625,False
+PixelSeal,hdr__stone3,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__stone3,Saturation +50%,clean,0.49609375,False
+PixelSeal,hdr__stone3,Crop 75%,marked,1.0,True
+PixelSeal,hdr__stone3,Crop 75%,clean,0.4296875,False
+PixelSeal,hdr__stone3,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__stone3,Rotate 2°,clean,0.48828125,False
+PixelSeal,hdr__stone3,Flip,marked,1.0,True
+PixelSeal,hdr__stone3,Flip,clean,0.48828125,False
+PixelSeal,hdr__sunset1,None,marked,1.0,True
+PixelSeal,hdr__sunset1,None,clean,0.48046875,False
+PixelSeal,hdr__sunset1,JPEG 90,marked,1.0,True
+PixelSeal,hdr__sunset1,JPEG 90,clean,0.51953125,False
+PixelSeal,hdr__sunset1,JPEG 75,marked,0.98828125,True
+PixelSeal,hdr__sunset1,JPEG 75,clean,0.55078125,False
+PixelSeal,hdr__sunset1,JPEG 50,marked,0.93359375,True
+PixelSeal,hdr__sunset1,JPEG 50,clean,0.4765625,False
+PixelSeal,hdr__sunset1,JPEG 30,marked,0.83203125,False
+PixelSeal,hdr__sunset1,JPEG 30,clean,0.49609375,False
+PixelSeal,hdr__sunset1,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__sunset1,Resize 0.75×,clean,0.48828125,False
+PixelSeal,hdr__sunset1,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__sunset1,Resize 0.5×,clean,0.46875,False
+PixelSeal,hdr__sunset1,Resize 0.25×,marked,1.0,True
+PixelSeal,hdr__sunset1,Resize 0.25×,clean,0.45703125,False
+PixelSeal,hdr__sunset1,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__sunset1,Blur σ=1,clean,0.42578125,False
+PixelSeal,hdr__sunset1,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__sunset1,Blur σ=2,clean,0.49609375,False
+PixelSeal,hdr__sunset1,Noise σ=5,marked,0.94921875,True
+PixelSeal,hdr__sunset1,Noise σ=5,clean,0.53125,False
+PixelSeal,hdr__sunset1,Noise σ=15,marked,0.6796875,False
+PixelSeal,hdr__sunset1,Noise σ=15,clean,0.5234375,False
+PixelSeal,hdr__sunset1,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__sunset1,Brightness +30%,clean,0.5,False
+PixelSeal,hdr__sunset1,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__sunset1,Contrast −30%,clean,0.515625,False
+PixelSeal,hdr__sunset1,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__sunset1,Saturation +50%,clean,0.4921875,False
+PixelSeal,hdr__sunset1,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__sunset1,Crop 75%,clean,0.53125,False
+PixelSeal,hdr__sunset1,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__sunset1,Rotate 2°,clean,0.48046875,False
+PixelSeal,hdr__sunset1,Flip,marked,1.0,True
+PixelSeal,hdr__sunset1,Flip,clean,0.5,False
+PixelSeal,hdr__sunset2,None,marked,1.0,True
+PixelSeal,hdr__sunset2,None,clean,0.5078125,False
+PixelSeal,hdr__sunset2,JPEG 90,marked,1.0,True
+PixelSeal,hdr__sunset2,JPEG 90,clean,0.48828125,False
+PixelSeal,hdr__sunset2,JPEG 75,marked,0.99609375,True
+PixelSeal,hdr__sunset2,JPEG 75,clean,0.4296875,False
+PixelSeal,hdr__sunset2,JPEG 50,marked,0.96875,True
+PixelSeal,hdr__sunset2,JPEG 50,clean,0.48828125,False
+PixelSeal,hdr__sunset2,JPEG 30,marked,0.88671875,False
+PixelSeal,hdr__sunset2,JPEG 30,clean,0.5078125,False
+PixelSeal,hdr__sunset2,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__sunset2,Resize 0.75×,clean,0.4921875,False
+PixelSeal,hdr__sunset2,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__sunset2,Resize 0.5×,clean,0.4765625,False
+PixelSeal,hdr__sunset2,Resize 0.25×,marked,0.98046875,True
+PixelSeal,hdr__sunset2,Resize 0.25×,clean,0.5078125,False
+PixelSeal,hdr__sunset2,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__sunset2,Blur σ=1,clean,0.49609375,False
+PixelSeal,hdr__sunset2,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__sunset2,Blur σ=2,clean,0.49609375,False
+PixelSeal,hdr__sunset2,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__sunset2,Noise σ=5,clean,0.453125,False
+PixelSeal,hdr__sunset2,Noise σ=15,marked,0.79296875,False
+PixelSeal,hdr__sunset2,Noise σ=15,clean,0.515625,False
+PixelSeal,hdr__sunset2,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__sunset2,Brightness +30%,clean,0.48828125,False
+PixelSeal,hdr__sunset2,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__sunset2,Contrast −30%,clean,0.484375,False
+PixelSeal,hdr__sunset2,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__sunset2,Saturation +50%,clean,0.5,False
+PixelSeal,hdr__sunset2,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__sunset2,Crop 75%,clean,0.47265625,False
+PixelSeal,hdr__sunset2,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__sunset2,Rotate 2°,clean,0.51171875,False
+PixelSeal,hdr__sunset2,Flip,marked,1.0,True
+PixelSeal,hdr__sunset2,Flip,clean,0.46875,False
+PixelSeal,hdr__sunset3,None,marked,0.99609375,True
+PixelSeal,hdr__sunset3,None,clean,0.46484375,False
+PixelSeal,hdr__sunset3,JPEG 90,marked,0.9921875,True
+PixelSeal,hdr__sunset3,JPEG 90,clean,0.4921875,False
+PixelSeal,hdr__sunset3,JPEG 75,marked,0.98046875,True
+PixelSeal,hdr__sunset3,JPEG 75,clean,0.5,False
+PixelSeal,hdr__sunset3,JPEG 50,marked,0.90234375,True
+PixelSeal,hdr__sunset3,JPEG 50,clean,0.4921875,False
+PixelSeal,hdr__sunset3,JPEG 30,marked,0.7734375,False
+PixelSeal,hdr__sunset3,JPEG 30,clean,0.515625,False
+PixelSeal,hdr__sunset3,Resize 0.75×,marked,0.99609375,True
+PixelSeal,hdr__sunset3,Resize 0.75×,clean,0.48828125,False
+PixelSeal,hdr__sunset3,Resize 0.5×,marked,0.99609375,True
+PixelSeal,hdr__sunset3,Resize 0.5×,clean,0.50390625,False
+PixelSeal,hdr__sunset3,Resize 0.25×,marked,0.98828125,True
+PixelSeal,hdr__sunset3,Resize 0.25×,clean,0.484375,False
+PixelSeal,hdr__sunset3,Blur σ=1,marked,0.99609375,True
+PixelSeal,hdr__sunset3,Blur σ=1,clean,0.5078125,False
+PixelSeal,hdr__sunset3,Blur σ=2,marked,0.98828125,True
+PixelSeal,hdr__sunset3,Blur σ=2,clean,0.51171875,False
+PixelSeal,hdr__sunset3,Noise σ=5,marked,0.953125,True
+PixelSeal,hdr__sunset3,Noise σ=5,clean,0.4609375,False
+PixelSeal,hdr__sunset3,Noise σ=15,marked,0.69140625,False
+PixelSeal,hdr__sunset3,Noise σ=15,clean,0.484375,False
+PixelSeal,hdr__sunset3,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__sunset3,Brightness +30%,clean,0.484375,False
+PixelSeal,hdr__sunset3,Contrast −30%,marked,0.9921875,True
+PixelSeal,hdr__sunset3,Contrast −30%,clean,0.49609375,False
+PixelSeal,hdr__sunset3,Saturation +50%,marked,0.99609375,True
+PixelSeal,hdr__sunset3,Saturation +50%,clean,0.46484375,False
+PixelSeal,hdr__sunset3,Crop 75%,marked,0.9375,True
+PixelSeal,hdr__sunset3,Crop 75%,clean,0.47265625,False
+PixelSeal,hdr__sunset3,Rotate 2°,marked,0.99609375,True
+PixelSeal,hdr__sunset3,Rotate 2°,clean,0.5,False
+PixelSeal,hdr__sunset3,Flip,marked,1.0,True
+PixelSeal,hdr__sunset3,Flip,clean,0.4375,False
+PixelSeal,hdr__sunset5,None,marked,1.0,True
+PixelSeal,hdr__sunset5,None,clean,0.48828125,False
+PixelSeal,hdr__sunset5,JPEG 90,marked,1.0,True
+PixelSeal,hdr__sunset5,JPEG 90,clean,0.484375,False
+PixelSeal,hdr__sunset5,JPEG 75,marked,1.0,True
+PixelSeal,hdr__sunset5,JPEG 75,clean,0.52734375,False
+PixelSeal,hdr__sunset5,JPEG 50,marked,0.96875,True
+PixelSeal,hdr__sunset5,JPEG 50,clean,0.4765625,False
+PixelSeal,hdr__sunset5,JPEG 30,marked,0.87890625,False
+PixelSeal,hdr__sunset5,JPEG 30,clean,0.48828125,False
+PixelSeal,hdr__sunset5,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__sunset5,Resize 0.75×,clean,0.50390625,False
+PixelSeal,hdr__sunset5,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__sunset5,Resize 0.5×,clean,0.51171875,False
+PixelSeal,hdr__sunset5,Resize 0.25×,marked,0.99609375,True
+PixelSeal,hdr__sunset5,Resize 0.25×,clean,0.47265625,False
+PixelSeal,hdr__sunset5,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__sunset5,Blur σ=1,clean,0.48046875,False
+PixelSeal,hdr__sunset5,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__sunset5,Blur σ=2,clean,0.5,False
+PixelSeal,hdr__sunset5,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__sunset5,Noise σ=5,clean,0.453125,False
+PixelSeal,hdr__sunset5,Noise σ=15,marked,0.7578125,False
+PixelSeal,hdr__sunset5,Noise σ=15,clean,0.47265625,False
+PixelSeal,hdr__sunset5,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__sunset5,Brightness +30%,clean,0.49609375,False
+PixelSeal,hdr__sunset5,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__sunset5,Contrast −30%,clean,0.49609375,False
+PixelSeal,hdr__sunset5,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__sunset5,Saturation +50%,clean,0.51171875,False
+PixelSeal,hdr__sunset5,Crop 75%,marked,1.0,True
+PixelSeal,hdr__sunset5,Crop 75%,clean,0.42578125,False
+PixelSeal,hdr__sunset5,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__sunset5,Rotate 2°,clean,0.5234375,False
+PixelSeal,hdr__sunset5,Flip,marked,1.0,True
+PixelSeal,hdr__sunset5,Flip,clean,0.51171875,False
+PixelSeal,hdr__tower3,None,marked,1.0,True
+PixelSeal,hdr__tower3,None,clean,0.46875,False
+PixelSeal,hdr__tower3,JPEG 90,marked,1.0,True
+PixelSeal,hdr__tower3,JPEG 90,clean,0.4375,False
+PixelSeal,hdr__tower3,JPEG 75,marked,0.9921875,True
+PixelSeal,hdr__tower3,JPEG 75,clean,0.44140625,False
+PixelSeal,hdr__tower3,JPEG 50,marked,0.96875,True
+PixelSeal,hdr__tower3,JPEG 50,clean,0.4609375,False
+PixelSeal,hdr__tower3,JPEG 30,marked,0.86328125,False
+PixelSeal,hdr__tower3,JPEG 30,clean,0.4453125,False
+PixelSeal,hdr__tower3,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__tower3,Resize 0.75×,clean,0.5,False
+PixelSeal,hdr__tower3,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__tower3,Resize 0.5×,clean,0.51171875,False
+PixelSeal,hdr__tower3,Resize 0.25×,marked,0.98046875,True
+PixelSeal,hdr__tower3,Resize 0.25×,clean,0.53515625,False
+PixelSeal,hdr__tower3,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__tower3,Blur σ=1,clean,0.48828125,False
+PixelSeal,hdr__tower3,Blur σ=2,marked,0.99609375,True
+PixelSeal,hdr__tower3,Blur σ=2,clean,0.41796875,False
+PixelSeal,hdr__tower3,Noise σ=5,marked,0.9921875,True
+PixelSeal,hdr__tower3,Noise σ=5,clean,0.421875,False
+PixelSeal,hdr__tower3,Noise σ=15,marked,0.69921875,False
+PixelSeal,hdr__tower3,Noise σ=15,clean,0.48046875,False
+PixelSeal,hdr__tower3,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__tower3,Brightness +30%,clean,0.42578125,False
+PixelSeal,hdr__tower3,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__tower3,Contrast −30%,clean,0.45703125,False
+PixelSeal,hdr__tower3,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__tower3,Saturation +50%,clean,0.4765625,False
+PixelSeal,hdr__tower3,Crop 75%,marked,0.99609375,True
+PixelSeal,hdr__tower3,Crop 75%,clean,0.5,False
+PixelSeal,hdr__tower3,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__tower3,Rotate 2°,clean,0.49609375,False
+PixelSeal,hdr__tower3,Flip,marked,0.99609375,True
+PixelSeal,hdr__tower3,Flip,clean,0.4375,False
+PixelSeal,hdr__trackField,None,marked,1.0,True
+PixelSeal,hdr__trackField,None,clean,0.484375,False
+PixelSeal,hdr__trackField,JPEG 90,marked,1.0,True
+PixelSeal,hdr__trackField,JPEG 90,clean,0.4609375,False
+PixelSeal,hdr__trackField,JPEG 75,marked,1.0,True
+PixelSeal,hdr__trackField,JPEG 75,clean,0.53125,False
+PixelSeal,hdr__trackField,JPEG 50,marked,0.99609375,True
+PixelSeal,hdr__trackField,JPEG 50,clean,0.46484375,False
+PixelSeal,hdr__trackField,JPEG 30,marked,0.90625,True
+PixelSeal,hdr__trackField,JPEG 30,clean,0.515625,False
+PixelSeal,hdr__trackField,Resize 0.75×,marked,0.99609375,True
+PixelSeal,hdr__trackField,Resize 0.75×,clean,0.52734375,False
+PixelSeal,hdr__trackField,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__trackField,Resize 0.5×,clean,0.5,False
+PixelSeal,hdr__trackField,Resize 0.25×,marked,0.984375,True
+PixelSeal,hdr__trackField,Resize 0.25×,clean,0.41796875,False
+PixelSeal,hdr__trackField,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__trackField,Blur σ=1,clean,0.51953125,False
+PixelSeal,hdr__trackField,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__trackField,Blur σ=2,clean,0.4921875,False
+PixelSeal,hdr__trackField,Noise σ=5,marked,0.99609375,True
+PixelSeal,hdr__trackField,Noise σ=5,clean,0.44921875,False
+PixelSeal,hdr__trackField,Noise σ=15,marked,0.828125,False
+PixelSeal,hdr__trackField,Noise σ=15,clean,0.4296875,False
+PixelSeal,hdr__trackField,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__trackField,Brightness +30%,clean,0.48828125,False
+PixelSeal,hdr__trackField,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__trackField,Contrast −30%,clean,0.484375,False
+PixelSeal,hdr__trackField,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__trackField,Saturation +50%,clean,0.48828125,False
+PixelSeal,hdr__trackField,Crop 75%,marked,1.0,True
+PixelSeal,hdr__trackField,Crop 75%,clean,0.52734375,False
+PixelSeal,hdr__trackField,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__trackField,Rotate 2°,clean,0.5625,False
+PixelSeal,hdr__trackField,Flip,marked,1.0,True
+PixelSeal,hdr__trackField,Flip,clean,0.48828125,False
+PixelSeal,hdr__tree2,None,marked,1.0,True
+PixelSeal,hdr__tree2,None,clean,0.52734375,False
+PixelSeal,hdr__tree2,JPEG 90,marked,1.0,True
+PixelSeal,hdr__tree2,JPEG 90,clean,0.48046875,False
+PixelSeal,hdr__tree2,JPEG 75,marked,1.0,True
+PixelSeal,hdr__tree2,JPEG 75,clean,0.5,False
+PixelSeal,hdr__tree2,JPEG 50,marked,0.98046875,True
+PixelSeal,hdr__tree2,JPEG 50,clean,0.5546875,False
+PixelSeal,hdr__tree2,JPEG 30,marked,0.87109375,False
+PixelSeal,hdr__tree2,JPEG 30,clean,0.5546875,False
+PixelSeal,hdr__tree2,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__tree2,Resize 0.75×,clean,0.51953125,False
+PixelSeal,hdr__tree2,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__tree2,Resize 0.5×,clean,0.546875,False
+PixelSeal,hdr__tree2,Resize 0.25×,marked,0.9921875,True
+PixelSeal,hdr__tree2,Resize 0.25×,clean,0.55078125,False
+PixelSeal,hdr__tree2,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__tree2,Blur σ=1,clean,0.52734375,False
+PixelSeal,hdr__tree2,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__tree2,Blur σ=2,clean,0.515625,False
+PixelSeal,hdr__tree2,Noise σ=5,marked,1.0,True
+PixelSeal,hdr__tree2,Noise σ=5,clean,0.4921875,False
+PixelSeal,hdr__tree2,Noise σ=15,marked,0.765625,False
+PixelSeal,hdr__tree2,Noise σ=15,clean,0.484375,False
+PixelSeal,hdr__tree2,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__tree2,Brightness +30%,clean,0.4921875,False
+PixelSeal,hdr__tree2,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__tree2,Contrast −30%,clean,0.54296875,False
+PixelSeal,hdr__tree2,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__tree2,Saturation +50%,clean,0.53125,False
+PixelSeal,hdr__tree2,Crop 75%,marked,1.0,True
+PixelSeal,hdr__tree2,Crop 75%,clean,0.4765625,False
+PixelSeal,hdr__tree2,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__tree2,Rotate 2°,clean,0.546875,False
+PixelSeal,hdr__tree2,Flip,marked,1.0,True
+PixelSeal,hdr__tree2,Flip,clean,0.50390625,False
+PixelSeal,hdr__tree3,None,marked,1.0,True
+PixelSeal,hdr__tree3,None,clean,0.51953125,False
+PixelSeal,hdr__tree3,JPEG 90,marked,1.0,True
+PixelSeal,hdr__tree3,JPEG 90,clean,0.4921875,False
+PixelSeal,hdr__tree3,JPEG 75,marked,1.0,True
+PixelSeal,hdr__tree3,JPEG 75,clean,0.5078125,False
+PixelSeal,hdr__tree3,JPEG 50,marked,0.96875,True
+PixelSeal,hdr__tree3,JPEG 50,clean,0.4921875,False
+PixelSeal,hdr__tree3,JPEG 30,marked,0.91015625,True
+PixelSeal,hdr__tree3,JPEG 30,clean,0.5390625,False
+PixelSeal,hdr__tree3,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__tree3,Resize 0.75×,clean,0.45703125,False
+PixelSeal,hdr__tree3,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__tree3,Resize 0.5×,clean,0.515625,False
+PixelSeal,hdr__tree3,Resize 0.25×,marked,0.9375,True
+PixelSeal,hdr__tree3,Resize 0.25×,clean,0.41015625,False
+PixelSeal,hdr__tree3,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__tree3,Blur σ=1,clean,0.45703125,False
+PixelSeal,hdr__tree3,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__tree3,Blur σ=2,clean,0.47265625,False
+PixelSeal,hdr__tree3,Noise σ=5,marked,0.98046875,True
+PixelSeal,hdr__tree3,Noise σ=5,clean,0.5234375,False
+PixelSeal,hdr__tree3,Noise σ=15,marked,0.78515625,False
+PixelSeal,hdr__tree3,Noise σ=15,clean,0.53125,False
+PixelSeal,hdr__tree3,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__tree3,Brightness +30%,clean,0.47265625,False
+PixelSeal,hdr__tree3,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__tree3,Contrast −30%,clean,0.48828125,False
+PixelSeal,hdr__tree3,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__tree3,Saturation +50%,clean,0.51953125,False
+PixelSeal,hdr__tree3,Crop 75%,marked,1.0,True
+PixelSeal,hdr__tree3,Crop 75%,clean,0.546875,False
+PixelSeal,hdr__tree3,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__tree3,Rotate 2°,clean,0.515625,False
+PixelSeal,hdr__tree3,Flip,marked,1.0,True
+PixelSeal,hdr__tree3,Flip,clean,0.484375,False
+PixelSeal,hdr__vendingMachine,None,marked,1.0,True
+PixelSeal,hdr__vendingMachine,None,clean,0.484375,False
+PixelSeal,hdr__vendingMachine,JPEG 90,marked,1.0,True
+PixelSeal,hdr__vendingMachine,JPEG 90,clean,0.46484375,False
+PixelSeal,hdr__vendingMachine,JPEG 75,marked,1.0,True
+PixelSeal,hdr__vendingMachine,JPEG 75,clean,0.46875,False
+PixelSeal,hdr__vendingMachine,JPEG 50,marked,0.94921875,True
+PixelSeal,hdr__vendingMachine,JPEG 50,clean,0.5,False
+PixelSeal,hdr__vendingMachine,JPEG 30,marked,0.83203125,False
+PixelSeal,hdr__vendingMachine,JPEG 30,clean,0.4609375,False
+PixelSeal,hdr__vendingMachine,Resize 0.75×,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Resize 0.75×,clean,0.46484375,False
+PixelSeal,hdr__vendingMachine,Resize 0.5×,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Resize 0.5×,clean,0.4765625,False
+PixelSeal,hdr__vendingMachine,Resize 0.25×,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Resize 0.25×,clean,0.53125,False
+PixelSeal,hdr__vendingMachine,Blur σ=1,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Blur σ=1,clean,0.4609375,False
+PixelSeal,hdr__vendingMachine,Blur σ=2,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Blur σ=2,clean,0.46875,False
+PixelSeal,hdr__vendingMachine,Noise σ=5,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Noise σ=5,clean,0.44921875,False
+PixelSeal,hdr__vendingMachine,Noise σ=15,marked,0.7109375,False
+PixelSeal,hdr__vendingMachine,Noise σ=15,clean,0.4140625,False
+PixelSeal,hdr__vendingMachine,Brightness +30%,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Brightness +30%,clean,0.5078125,False
+PixelSeal,hdr__vendingMachine,Contrast −30%,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Contrast −30%,clean,0.47265625,False
+PixelSeal,hdr__vendingMachine,Saturation +50%,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Saturation +50%,clean,0.48828125,False
+PixelSeal,hdr__vendingMachine,Crop 75%,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Crop 75%,clean,0.46484375,False
+PixelSeal,hdr__vendingMachine,Rotate 2°,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Rotate 2°,clean,0.4609375,False
+PixelSeal,hdr__vendingMachine,Flip,marked,1.0,True
+PixelSeal,hdr__vendingMachine,Flip,clean,0.4921875,False
+PixelSeal,multispectral1__AsianFemale,None,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,None,clean,0.50390625,False
+PixelSeal,multispectral1__AsianFemale,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,JPEG 90,clean,0.4375,False
+PixelSeal,multispectral1__AsianFemale,JPEG 75,marked,0.99609375,True
+PixelSeal,multispectral1__AsianFemale,JPEG 75,clean,0.515625,False
+PixelSeal,multispectral1__AsianFemale,JPEG 50,marked,0.96484375,True
+PixelSeal,multispectral1__AsianFemale,JPEG 50,clean,0.47265625,False
+PixelSeal,multispectral1__AsianFemale,JPEG 30,marked,0.8828125,False
+PixelSeal,multispectral1__AsianFemale,JPEG 30,clean,0.4921875,False
+PixelSeal,multispectral1__AsianFemale,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Resize 0.75×,clean,0.4921875,False
+PixelSeal,multispectral1__AsianFemale,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Resize 0.5×,clean,0.48828125,False
+PixelSeal,multispectral1__AsianFemale,Resize 0.25×,marked,0.98828125,True
+PixelSeal,multispectral1__AsianFemale,Resize 0.25×,clean,0.46875,False
+PixelSeal,multispectral1__AsianFemale,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Blur σ=1,clean,0.4921875,False
+PixelSeal,multispectral1__AsianFemale,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Blur σ=2,clean,0.43359375,False
+PixelSeal,multispectral1__AsianFemale,Noise σ=5,marked,0.98046875,True
+PixelSeal,multispectral1__AsianFemale,Noise σ=5,clean,0.4453125,False
+PixelSeal,multispectral1__AsianFemale,Noise σ=15,marked,0.703125,False
+PixelSeal,multispectral1__AsianFemale,Noise σ=15,clean,0.484375,False
+PixelSeal,multispectral1__AsianFemale,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Brightness +30%,clean,0.4765625,False
+PixelSeal,multispectral1__AsianFemale,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Contrast −30%,clean,0.44921875,False
+PixelSeal,multispectral1__AsianFemale,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Saturation +50%,clean,0.50390625,False
+PixelSeal,multispectral1__AsianFemale,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Crop 75%,clean,0.51953125,False
+PixelSeal,multispectral1__AsianFemale,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Rotate 2°,clean,0.47265625,False
+PixelSeal,multispectral1__AsianFemale,Flip,marked,1.0,True
+PixelSeal,multispectral1__AsianFemale,Flip,clean,0.49609375,False
+PixelSeal,multispectral1__CarTrophiesTungsten,None,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,None,clean,0.4921875,False
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 90,clean,0.4765625,False
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 75,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 75,clean,0.52734375,False
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 50,marked,0.94921875,True
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 50,clean,0.5,False
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 30,marked,0.89453125,False
+PixelSeal,multispectral1__CarTrophiesTungsten,JPEG 30,clean,0.4921875,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Resize 0.75×,clean,0.50390625,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Resize 0.5×,clean,0.48046875,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Resize 0.25×,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Resize 0.25×,clean,0.4609375,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Blur σ=1,clean,0.48828125,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Blur σ=2,clean,0.484375,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Noise σ=5,marked,0.9921875,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Noise σ=5,clean,0.5234375,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Noise σ=15,marked,0.7421875,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Noise σ=15,clean,0.50390625,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Brightness +30%,clean,0.5078125,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Contrast −30%,clean,0.4609375,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Saturation +50%,clean,0.50390625,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Crop 75%,clean,0.46875,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Rotate 2°,clean,0.46484375,False
+PixelSeal,multispectral1__CarTrophiesTungsten,Flip,marked,1.0,True
+PixelSeal,multispectral1__CarTrophiesTungsten,Flip,clean,0.48828125,False
+PixelSeal,multispectral1__CaucasianMale,None,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,None,clean,0.51953125,False
+PixelSeal,multispectral1__CaucasianMale,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,JPEG 90,clean,0.515625,False
+PixelSeal,multispectral1__CaucasianMale,JPEG 75,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,JPEG 75,clean,0.53125,False
+PixelSeal,multispectral1__CaucasianMale,JPEG 50,marked,0.98828125,True
+PixelSeal,multispectral1__CaucasianMale,JPEG 50,clean,0.5078125,False
+PixelSeal,multispectral1__CaucasianMale,JPEG 30,marked,0.84765625,False
+PixelSeal,multispectral1__CaucasianMale,JPEG 30,clean,0.51171875,False
+PixelSeal,multispectral1__CaucasianMale,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Resize 0.75×,clean,0.49609375,False
+PixelSeal,multispectral1__CaucasianMale,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Resize 0.5×,clean,0.4921875,False
+PixelSeal,multispectral1__CaucasianMale,Resize 0.25×,marked,0.98828125,True
+PixelSeal,multispectral1__CaucasianMale,Resize 0.25×,clean,0.4921875,False
+PixelSeal,multispectral1__CaucasianMale,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Blur σ=1,clean,0.5,False
+PixelSeal,multispectral1__CaucasianMale,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Blur σ=2,clean,0.48046875,False
+PixelSeal,multispectral1__CaucasianMale,Noise σ=5,marked,0.98828125,True
+PixelSeal,multispectral1__CaucasianMale,Noise σ=5,clean,0.50390625,False
+PixelSeal,multispectral1__CaucasianMale,Noise σ=15,marked,0.75,False
+PixelSeal,multispectral1__CaucasianMale,Noise σ=15,clean,0.51171875,False
+PixelSeal,multispectral1__CaucasianMale,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Brightness +30%,clean,0.4921875,False
+PixelSeal,multispectral1__CaucasianMale,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Contrast −30%,clean,0.4921875,False
+PixelSeal,multispectral1__CaucasianMale,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Saturation +50%,clean,0.50390625,False
+PixelSeal,multispectral1__CaucasianMale,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Crop 75%,clean,0.46875,False
+PixelSeal,multispectral1__CaucasianMale,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Rotate 2°,clean,0.484375,False
+PixelSeal,multispectral1__CaucasianMale,Flip,marked,1.0,True
+PixelSeal,multispectral1__CaucasianMale,Flip,clean,0.51171875,False
+PixelSeal,multispectral1__Fruit,None,marked,1.0,True
+PixelSeal,multispectral1__Fruit,None,clean,0.4921875,False
+PixelSeal,multispectral1__Fruit,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__Fruit,JPEG 90,clean,0.5078125,False
+PixelSeal,multispectral1__Fruit,JPEG 75,marked,0.9921875,True
+PixelSeal,multispectral1__Fruit,JPEG 75,clean,0.50390625,False
+PixelSeal,multispectral1__Fruit,JPEG 50,marked,0.953125,True
+PixelSeal,multispectral1__Fruit,JPEG 50,clean,0.53515625,False
+PixelSeal,multispectral1__Fruit,JPEG 30,marked,0.875,False
+PixelSeal,multispectral1__Fruit,JPEG 30,clean,0.4921875,False
+PixelSeal,multispectral1__Fruit,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__Fruit,Resize 0.75×,clean,0.515625,False
+PixelSeal,multispectral1__Fruit,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__Fruit,Resize 0.5×,clean,0.52734375,False
+PixelSeal,multispectral1__Fruit,Resize 0.25×,marked,0.9609375,True
+PixelSeal,multispectral1__Fruit,Resize 0.25×,clean,0.5078125,False
+PixelSeal,multispectral1__Fruit,Blur σ=1,marked,0.99609375,True
+PixelSeal,multispectral1__Fruit,Blur σ=1,clean,0.47265625,False
+PixelSeal,multispectral1__Fruit,Blur σ=2,marked,0.9921875,True
+PixelSeal,multispectral1__Fruit,Blur σ=2,clean,0.40625,False
+PixelSeal,multispectral1__Fruit,Noise σ=5,marked,0.9765625,True
+PixelSeal,multispectral1__Fruit,Noise σ=5,clean,0.53515625,False
+PixelSeal,multispectral1__Fruit,Noise σ=15,marked,0.75,False
+PixelSeal,multispectral1__Fruit,Noise σ=15,clean,0.5078125,False
+PixelSeal,multispectral1__Fruit,Brightness +30%,marked,0.99609375,True
+PixelSeal,multispectral1__Fruit,Brightness +30%,clean,0.515625,False
+PixelSeal,multispectral1__Fruit,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__Fruit,Contrast −30%,clean,0.4921875,False
+PixelSeal,multispectral1__Fruit,Saturation +50%,marked,0.99609375,True
+PixelSeal,multispectral1__Fruit,Saturation +50%,clean,0.53515625,False
+PixelSeal,multispectral1__Fruit,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__Fruit,Crop 75%,clean,0.51171875,False
+PixelSeal,multispectral1__Fruit,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__Fruit,Rotate 2°,clean,0.5390625,False
+PixelSeal,multispectral1__Fruit,Flip,marked,1.0,True
+PixelSeal,multispectral1__Fruit,Flip,clean,0.53515625,False
+PixelSeal,multispectral1__JapaneseDoll,None,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,None,clean,0.51953125,False
+PixelSeal,multispectral1__JapaneseDoll,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,JPEG 90,clean,0.52734375,False
+PixelSeal,multispectral1__JapaneseDoll,JPEG 75,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,JPEG 75,clean,0.48828125,False
+PixelSeal,multispectral1__JapaneseDoll,JPEG 50,marked,0.9609375,True
+PixelSeal,multispectral1__JapaneseDoll,JPEG 50,clean,0.47265625,False
+PixelSeal,multispectral1__JapaneseDoll,JPEG 30,marked,0.85546875,False
+PixelSeal,multispectral1__JapaneseDoll,JPEG 30,clean,0.5625,False
+PixelSeal,multispectral1__JapaneseDoll,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Resize 0.75×,clean,0.53125,False
+PixelSeal,multispectral1__JapaneseDoll,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Resize 0.5×,clean,0.50390625,False
+PixelSeal,multispectral1__JapaneseDoll,Resize 0.25×,marked,0.9921875,True
+PixelSeal,multispectral1__JapaneseDoll,Resize 0.25×,clean,0.49609375,False
+PixelSeal,multispectral1__JapaneseDoll,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Blur σ=1,clean,0.48046875,False
+PixelSeal,multispectral1__JapaneseDoll,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Blur σ=2,clean,0.53515625,False
+PixelSeal,multispectral1__JapaneseDoll,Noise σ=5,marked,0.96484375,True
+PixelSeal,multispectral1__JapaneseDoll,Noise σ=5,clean,0.5234375,False
+PixelSeal,multispectral1__JapaneseDoll,Noise σ=15,marked,0.7265625,False
+PixelSeal,multispectral1__JapaneseDoll,Noise σ=15,clean,0.46484375,False
+PixelSeal,multispectral1__JapaneseDoll,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Brightness +30%,clean,0.5234375,False
+PixelSeal,multispectral1__JapaneseDoll,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Contrast −30%,clean,0.51171875,False
+PixelSeal,multispectral1__JapaneseDoll,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Saturation +50%,clean,0.51953125,False
+PixelSeal,multispectral1__JapaneseDoll,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Crop 75%,clean,0.484375,False
+PixelSeal,multispectral1__JapaneseDoll,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Rotate 2°,clean,0.51171875,False
+PixelSeal,multispectral1__JapaneseDoll,Flip,marked,1.0,True
+PixelSeal,multispectral1__JapaneseDoll,Flip,clean,0.4921875,False
+PixelSeal,multispectral1__Lily,None,marked,1.0,True
+PixelSeal,multispectral1__Lily,None,clean,0.51171875,False
+PixelSeal,multispectral1__Lily,JPEG 90,marked,0.98828125,True
+PixelSeal,multispectral1__Lily,JPEG 90,clean,0.515625,False
+PixelSeal,multispectral1__Lily,JPEG 75,marked,0.9921875,True
+PixelSeal,multispectral1__Lily,JPEG 75,clean,0.46875,False
+PixelSeal,multispectral1__Lily,JPEG 50,marked,0.8828125,False
+PixelSeal,multispectral1__Lily,JPEG 50,clean,0.46484375,False
+PixelSeal,multispectral1__Lily,JPEG 30,marked,0.75390625,False
+PixelSeal,multispectral1__Lily,JPEG 30,clean,0.55078125,False
+PixelSeal,multispectral1__Lily,Resize 0.75×,marked,0.99609375,True
+PixelSeal,multispectral1__Lily,Resize 0.75×,clean,0.48828125,False
+PixelSeal,multispectral1__Lily,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__Lily,Resize 0.5×,clean,0.5078125,False
+PixelSeal,multispectral1__Lily,Resize 0.25×,marked,0.9296875,True
+PixelSeal,multispectral1__Lily,Resize 0.25×,clean,0.5,False
+PixelSeal,multispectral1__Lily,Blur σ=1,marked,0.99609375,True
+PixelSeal,multispectral1__Lily,Blur σ=1,clean,0.49609375,False
+PixelSeal,multispectral1__Lily,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__Lily,Blur σ=2,clean,0.4375,False
+PixelSeal,multispectral1__Lily,Noise σ=5,marked,0.96875,True
+PixelSeal,multispectral1__Lily,Noise σ=5,clean,0.4921875,False
+PixelSeal,multispectral1__Lily,Noise σ=15,marked,0.67578125,False
+PixelSeal,multispectral1__Lily,Noise σ=15,clean,0.484375,False
+PixelSeal,multispectral1__Lily,Brightness +30%,marked,0.99609375,True
+PixelSeal,multispectral1__Lily,Brightness +30%,clean,0.49609375,False
+PixelSeal,multispectral1__Lily,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__Lily,Contrast −30%,clean,0.4765625,False
+PixelSeal,multispectral1__Lily,Saturation +50%,marked,0.99609375,True
+PixelSeal,multispectral1__Lily,Saturation +50%,clean,0.49609375,False
+PixelSeal,multispectral1__Lily,Crop 75%,marked,0.98828125,True
+PixelSeal,multispectral1__Lily,Crop 75%,clean,0.51171875,False
+PixelSeal,multispectral1__Lily,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__Lily,Rotate 2°,clean,0.50390625,False
+PixelSeal,multispectral1__Lily,Flip,marked,1.0,True
+PixelSeal,multispectral1__Lily,Flip,clean,0.49609375,False
+PixelSeal,multispectral1__MacbethTungstenLab,None,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,None,clean,0.484375,False
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 90,clean,0.51953125,False
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 75,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 75,clean,0.47265625,False
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 50,marked,0.97265625,True
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 50,clean,0.53515625,False
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 30,marked,0.84375,False
+PixelSeal,multispectral1__MacbethTungstenLab,JPEG 30,clean,0.50390625,False
+PixelSeal,multispectral1__MacbethTungstenLab,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Resize 0.75×,clean,0.49609375,False
+PixelSeal,multispectral1__MacbethTungstenLab,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Resize 0.5×,clean,0.48046875,False
+PixelSeal,multispectral1__MacbethTungstenLab,Resize 0.25×,marked,0.99609375,True
+PixelSeal,multispectral1__MacbethTungstenLab,Resize 0.25×,clean,0.5,False
+PixelSeal,multispectral1__MacbethTungstenLab,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Blur σ=1,clean,0.5078125,False
+PixelSeal,multispectral1__MacbethTungstenLab,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Blur σ=2,clean,0.51171875,False
+PixelSeal,multispectral1__MacbethTungstenLab,Noise σ=5,marked,0.97265625,True
+PixelSeal,multispectral1__MacbethTungstenLab,Noise σ=5,clean,0.50390625,False
+PixelSeal,multispectral1__MacbethTungstenLab,Noise σ=15,marked,0.70703125,False
+PixelSeal,multispectral1__MacbethTungstenLab,Noise σ=15,clean,0.50390625,False
+PixelSeal,multispectral1__MacbethTungstenLab,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Brightness +30%,clean,0.49609375,False
+PixelSeal,multispectral1__MacbethTungstenLab,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Contrast −30%,clean,0.515625,False
+PixelSeal,multispectral1__MacbethTungstenLab,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Saturation +50%,clean,0.53515625,False
+PixelSeal,multispectral1__MacbethTungstenLab,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Crop 75%,clean,0.5234375,False
+PixelSeal,multispectral1__MacbethTungstenLab,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Rotate 2°,clean,0.48046875,False
+PixelSeal,multispectral1__MacbethTungstenLab,Flip,marked,1.0,True
+PixelSeal,multispectral1__MacbethTungstenLab,Flip,clean,0.515625,False
+PixelSeal,multispectral1__MemorialChurchInterior,None,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,None,clean,0.5078125,False
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 90,clean,0.4921875,False
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 75,marked,0.9921875,True
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 75,clean,0.5,False
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 50,marked,0.91015625,True
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 50,clean,0.484375,False
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 30,marked,0.8125,False
+PixelSeal,multispectral1__MemorialChurchInterior,JPEG 30,clean,0.53125,False
+PixelSeal,multispectral1__MemorialChurchInterior,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Resize 0.75×,clean,0.515625,False
+PixelSeal,multispectral1__MemorialChurchInterior,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Resize 0.5×,clean,0.47265625,False
+PixelSeal,multispectral1__MemorialChurchInterior,Resize 0.25×,marked,0.984375,True
+PixelSeal,multispectral1__MemorialChurchInterior,Resize 0.25×,clean,0.4765625,False
+PixelSeal,multispectral1__MemorialChurchInterior,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Blur σ=1,clean,0.48828125,False
+PixelSeal,multispectral1__MemorialChurchInterior,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Blur σ=2,clean,0.47265625,False
+PixelSeal,multispectral1__MemorialChurchInterior,Noise σ=5,marked,0.93359375,True
+PixelSeal,multispectral1__MemorialChurchInterior,Noise σ=5,clean,0.46484375,False
+PixelSeal,multispectral1__MemorialChurchInterior,Noise σ=15,marked,0.62109375,False
+PixelSeal,multispectral1__MemorialChurchInterior,Noise σ=15,clean,0.46875,False
+PixelSeal,multispectral1__MemorialChurchInterior,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Brightness +30%,clean,0.4921875,False
+PixelSeal,multispectral1__MemorialChurchInterior,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Contrast −30%,clean,0.51171875,False
+PixelSeal,multispectral1__MemorialChurchInterior,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Saturation +50%,clean,0.515625,False
+PixelSeal,multispectral1__MemorialChurchInterior,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Crop 75%,clean,0.52734375,False
+PixelSeal,multispectral1__MemorialChurchInterior,Rotate 2°,marked,0.99609375,True
+PixelSeal,multispectral1__MemorialChurchInterior,Rotate 2°,clean,0.484375,False
+PixelSeal,multispectral1__MemorialChurchInterior,Flip,marked,1.0,True
+PixelSeal,multispectral1__MemorialChurchInterior,Flip,clean,0.4765625,False
+PixelSeal,multispectral1__Peppers,None,marked,1.0,True
+PixelSeal,multispectral1__Peppers,None,clean,0.515625,False
+PixelSeal,multispectral1__Peppers,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__Peppers,JPEG 90,clean,0.48046875,False
+PixelSeal,multispectral1__Peppers,JPEG 75,marked,0.9921875,True
+PixelSeal,multispectral1__Peppers,JPEG 75,clean,0.51171875,False
+PixelSeal,multispectral1__Peppers,JPEG 50,marked,0.95703125,True
+PixelSeal,multispectral1__Peppers,JPEG 50,clean,0.4921875,False
+PixelSeal,multispectral1__Peppers,JPEG 30,marked,0.82421875,False
+PixelSeal,multispectral1__Peppers,JPEG 30,clean,0.47265625,False
+PixelSeal,multispectral1__Peppers,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Resize 0.75×,clean,0.48828125,False
+PixelSeal,multispectral1__Peppers,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Resize 0.5×,clean,0.50390625,False
+PixelSeal,multispectral1__Peppers,Resize 0.25×,marked,0.98828125,True
+PixelSeal,multispectral1__Peppers,Resize 0.25×,clean,0.453125,False
+PixelSeal,multispectral1__Peppers,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Blur σ=1,clean,0.5,False
+PixelSeal,multispectral1__Peppers,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Blur σ=2,clean,0.4765625,False
+PixelSeal,multispectral1__Peppers,Noise σ=5,marked,0.95703125,True
+PixelSeal,multispectral1__Peppers,Noise σ=5,clean,0.5234375,False
+PixelSeal,multispectral1__Peppers,Noise σ=15,marked,0.54296875,False
+PixelSeal,multispectral1__Peppers,Noise σ=15,clean,0.51953125,False
+PixelSeal,multispectral1__Peppers,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Brightness +30%,clean,0.5,False
+PixelSeal,multispectral1__Peppers,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Contrast −30%,clean,0.5078125,False
+PixelSeal,multispectral1__Peppers,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Saturation +50%,clean,0.46875,False
+PixelSeal,multispectral1__Peppers,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Crop 75%,clean,0.453125,False
+PixelSeal,multispectral1__Peppers,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Rotate 2°,clean,0.484375,False
+PixelSeal,multispectral1__Peppers,Flip,marked,1.0,True
+PixelSeal,multispectral1__Peppers,Flip,clean,0.515625,False
+PixelSeal,multispectral1__RedRose,None,marked,1.0,True
+PixelSeal,multispectral1__RedRose,None,clean,0.46484375,False
+PixelSeal,multispectral1__RedRose,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__RedRose,JPEG 90,clean,0.4765625,False
+PixelSeal,multispectral1__RedRose,JPEG 75,marked,1.0,True
+PixelSeal,multispectral1__RedRose,JPEG 75,clean,0.484375,False
+PixelSeal,multispectral1__RedRose,JPEG 50,marked,0.96875,True
+PixelSeal,multispectral1__RedRose,JPEG 50,clean,0.5,False
+PixelSeal,multispectral1__RedRose,JPEG 30,marked,0.83984375,False
+PixelSeal,multispectral1__RedRose,JPEG 30,clean,0.52734375,False
+PixelSeal,multispectral1__RedRose,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Resize 0.75×,clean,0.4609375,False
+PixelSeal,multispectral1__RedRose,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Resize 0.5×,clean,0.45703125,False
+PixelSeal,multispectral1__RedRose,Resize 0.25×,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Resize 0.25×,clean,0.5078125,False
+PixelSeal,multispectral1__RedRose,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Blur σ=1,clean,0.484375,False
+PixelSeal,multispectral1__RedRose,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Blur σ=2,clean,0.49609375,False
+PixelSeal,multispectral1__RedRose,Noise σ=5,marked,0.98828125,True
+PixelSeal,multispectral1__RedRose,Noise σ=5,clean,0.48046875,False
+PixelSeal,multispectral1__RedRose,Noise σ=15,marked,0.6953125,False
+PixelSeal,multispectral1__RedRose,Noise σ=15,clean,0.45703125,False
+PixelSeal,multispectral1__RedRose,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Brightness +30%,clean,0.51171875,False
+PixelSeal,multispectral1__RedRose,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Contrast −30%,clean,0.50390625,False
+PixelSeal,multispectral1__RedRose,Saturation +50%,marked,0.9453125,True
+PixelSeal,multispectral1__RedRose,Saturation +50%,clean,0.4375,False
+PixelSeal,multispectral1__RedRose,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Crop 75%,clean,0.48828125,False
+PixelSeal,multispectral1__RedRose,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Rotate 2°,clean,0.52734375,False
+PixelSeal,multispectral1__RedRose,Flip,marked,1.0,True
+PixelSeal,multispectral1__RedRose,Flip,clean,0.48828125,False
+PixelSeal,multispectral1__StuffedAnimals,None,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,None,clean,0.4453125,False
+PixelSeal,multispectral1__StuffedAnimals,JPEG 90,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,JPEG 90,clean,0.4609375,False
+PixelSeal,multispectral1__StuffedAnimals,JPEG 75,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,JPEG 75,clean,0.44921875,False
+PixelSeal,multispectral1__StuffedAnimals,JPEG 50,marked,0.95703125,True
+PixelSeal,multispectral1__StuffedAnimals,JPEG 50,clean,0.4609375,False
+PixelSeal,multispectral1__StuffedAnimals,JPEG 30,marked,0.87890625,False
+PixelSeal,multispectral1__StuffedAnimals,JPEG 30,clean,0.515625,False
+PixelSeal,multispectral1__StuffedAnimals,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Resize 0.75×,clean,0.43359375,False
+PixelSeal,multispectral1__StuffedAnimals,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Resize 0.5×,clean,0.47265625,False
+PixelSeal,multispectral1__StuffedAnimals,Resize 0.25×,marked,0.98046875,True
+PixelSeal,multispectral1__StuffedAnimals,Resize 0.25×,clean,0.46875,False
+PixelSeal,multispectral1__StuffedAnimals,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Blur σ=1,clean,0.51171875,False
+PixelSeal,multispectral1__StuffedAnimals,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Blur σ=2,clean,0.51171875,False
+PixelSeal,multispectral1__StuffedAnimals,Noise σ=5,marked,0.98046875,True
+PixelSeal,multispectral1__StuffedAnimals,Noise σ=5,clean,0.43359375,False
+PixelSeal,multispectral1__StuffedAnimals,Noise σ=15,marked,0.7734375,False
+PixelSeal,multispectral1__StuffedAnimals,Noise σ=15,clean,0.51953125,False
+PixelSeal,multispectral1__StuffedAnimals,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Brightness +30%,clean,0.4453125,False
+PixelSeal,multispectral1__StuffedAnimals,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Contrast −30%,clean,0.45703125,False
+PixelSeal,multispectral1__StuffedAnimals,Saturation +50%,marked,0.98828125,True
+PixelSeal,multispectral1__StuffedAnimals,Saturation +50%,clean,0.46875,False
+PixelSeal,multispectral1__StuffedAnimals,Crop 75%,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Crop 75%,clean,0.5703125,False
+PixelSeal,multispectral1__StuffedAnimals,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Rotate 2°,clean,0.47265625,False
+PixelSeal,multispectral1__StuffedAnimals,Flip,marked,1.0,True
+PixelSeal,multispectral1__StuffedAnimals,Flip,clean,0.45703125,False
+PixelSeal,multispectral1__Tomatoes,None,marked,1.0,True
+PixelSeal,multispectral1__Tomatoes,None,clean,0.484375,False
+PixelSeal,multispectral1__Tomatoes,JPEG 90,marked,0.9921875,True
+PixelSeal,multispectral1__Tomatoes,JPEG 90,clean,0.44140625,False
+PixelSeal,multispectral1__Tomatoes,JPEG 75,marked,0.99609375,True
+PixelSeal,multispectral1__Tomatoes,JPEG 75,clean,0.4765625,False
+PixelSeal,multispectral1__Tomatoes,JPEG 50,marked,0.94140625,True
+PixelSeal,multispectral1__Tomatoes,JPEG 50,clean,0.43359375,False
+PixelSeal,multispectral1__Tomatoes,JPEG 30,marked,0.78515625,False
+PixelSeal,multispectral1__Tomatoes,JPEG 30,clean,0.5078125,False
+PixelSeal,multispectral1__Tomatoes,Resize 0.75×,marked,0.99609375,True
+PixelSeal,multispectral1__Tomatoes,Resize 0.75×,clean,0.48046875,False
+PixelSeal,multispectral1__Tomatoes,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral1__Tomatoes,Resize 0.5×,clean,0.4609375,False
+PixelSeal,multispectral1__Tomatoes,Resize 0.25×,marked,0.98828125,True
+PixelSeal,multispectral1__Tomatoes,Resize 0.25×,clean,0.44921875,False
+PixelSeal,multispectral1__Tomatoes,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral1__Tomatoes,Blur σ=1,clean,0.46484375,False
+PixelSeal,multispectral1__Tomatoes,Blur σ=2,marked,0.99609375,True
+PixelSeal,multispectral1__Tomatoes,Blur σ=2,clean,0.4296875,False
+PixelSeal,multispectral1__Tomatoes,Noise σ=5,marked,0.98828125,True
+PixelSeal,multispectral1__Tomatoes,Noise σ=5,clean,0.44921875,False
+PixelSeal,multispectral1__Tomatoes,Noise σ=15,marked,0.703125,False
+PixelSeal,multispectral1__Tomatoes,Noise σ=15,clean,0.4375,False
+PixelSeal,multispectral1__Tomatoes,Brightness +30%,marked,0.99609375,True
+PixelSeal,multispectral1__Tomatoes,Brightness +30%,clean,0.46484375,False
+PixelSeal,multispectral1__Tomatoes,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral1__Tomatoes,Contrast −30%,clean,0.49609375,False
+PixelSeal,multispectral1__Tomatoes,Saturation +50%,marked,0.99609375,True
+PixelSeal,multispectral1__Tomatoes,Saturation +50%,clean,0.46484375,False
+PixelSeal,multispectral1__Tomatoes,Crop 75%,marked,0.9921875,True
+PixelSeal,multispectral1__Tomatoes,Crop 75%,clean,0.4921875,False
+PixelSeal,multispectral1__Tomatoes,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral1__Tomatoes,Rotate 2°,clean,0.4921875,False
+PixelSeal,multispectral1__Tomatoes,Flip,marked,1.0,True
+PixelSeal,multispectral1__Tomatoes,Flip,clean,0.4765625,False
+PixelSeal,multispectral2__EsserBlocks,None,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,None,clean,0.4921875,False
+PixelSeal,multispectral2__EsserBlocks,JPEG 90,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,JPEG 90,clean,0.46484375,False
+PixelSeal,multispectral2__EsserBlocks,JPEG 75,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,JPEG 75,clean,0.515625,False
+PixelSeal,multispectral2__EsserBlocks,JPEG 50,marked,0.97265625,True
+PixelSeal,multispectral2__EsserBlocks,JPEG 50,clean,0.46484375,False
+PixelSeal,multispectral2__EsserBlocks,JPEG 30,marked,0.89453125,False
+PixelSeal,multispectral2__EsserBlocks,JPEG 30,clean,0.46484375,False
+PixelSeal,multispectral2__EsserBlocks,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Resize 0.75×,clean,0.4921875,False
+PixelSeal,multispectral2__EsserBlocks,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Resize 0.5×,clean,0.48046875,False
+PixelSeal,multispectral2__EsserBlocks,Resize 0.25×,marked,0.96484375,True
+PixelSeal,multispectral2__EsserBlocks,Resize 0.25×,clean,0.4765625,False
+PixelSeal,multispectral2__EsserBlocks,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Blur σ=1,clean,0.48046875,False
+PixelSeal,multispectral2__EsserBlocks,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Blur σ=2,clean,0.48046875,False
+PixelSeal,multispectral2__EsserBlocks,Noise σ=5,marked,0.9921875,True
+PixelSeal,multispectral2__EsserBlocks,Noise σ=5,clean,0.48046875,False
+PixelSeal,multispectral2__EsserBlocks,Noise σ=15,marked,0.8046875,False
+PixelSeal,multispectral2__EsserBlocks,Noise σ=15,clean,0.484375,False
+PixelSeal,multispectral2__EsserBlocks,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Brightness +30%,clean,0.51953125,False
+PixelSeal,multispectral2__EsserBlocks,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Contrast −30%,clean,0.4765625,False
+PixelSeal,multispectral2__EsserBlocks,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Saturation +50%,clean,0.47265625,False
+PixelSeal,multispectral2__EsserBlocks,Crop 75%,marked,0.984375,True
+PixelSeal,multispectral2__EsserBlocks,Crop 75%,clean,0.53125,False
+PixelSeal,multispectral2__EsserBlocks,Rotate 2°,marked,0.99609375,True
+PixelSeal,multispectral2__EsserBlocks,Rotate 2°,clean,0.55859375,False
+PixelSeal,multispectral2__EsserBlocks,Flip,marked,1.0,True
+PixelSeal,multispectral2__EsserBlocks,Flip,clean,0.46484375,False
+PixelSeal,multispectral2__MCCfullresWithNIR,None,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,None,clean,0.5,False
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 90,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 90,clean,0.515625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 75,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 75,clean,0.51171875,False
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 50,marked,0.984375,True
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 50,clean,0.53125,False
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 30,marked,0.8203125,False
+PixelSeal,multispectral2__MCCfullresWithNIR,JPEG 30,clean,0.46875,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Resize 0.75×,clean,0.51171875,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Resize 0.5×,clean,0.51953125,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Resize 0.25×,marked,0.99609375,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Resize 0.25×,clean,0.484375,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Blur σ=1,clean,0.5390625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Blur σ=2,clean,0.47265625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Noise σ=5,marked,0.9921875,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Noise σ=5,clean,0.50390625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Noise σ=15,marked,0.72265625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Noise σ=15,clean,0.50390625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Brightness +30%,clean,0.56640625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Contrast −30%,clean,0.57421875,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Saturation +50%,clean,0.55078125,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Crop 75%,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Crop 75%,clean,0.515625,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Rotate 2°,clean,0.5234375,False
+PixelSeal,multispectral2__MCCfullresWithNIR,Flip,marked,1.0,True
+PixelSeal,multispectral2__MCCfullresWithNIR,Flip,clean,0.48828125,False
+PixelSeal,multispectral2__books,None,marked,1.0,True
+PixelSeal,multispectral2__books,None,clean,0.47265625,False
+PixelSeal,multispectral2__books,JPEG 90,marked,1.0,True
+PixelSeal,multispectral2__books,JPEG 90,clean,0.45703125,False
+PixelSeal,multispectral2__books,JPEG 75,marked,1.0,True
+PixelSeal,multispectral2__books,JPEG 75,clean,0.453125,False
+PixelSeal,multispectral2__books,JPEG 50,marked,0.9921875,True
+PixelSeal,multispectral2__books,JPEG 50,clean,0.484375,False
+PixelSeal,multispectral2__books,JPEG 30,marked,0.875,False
+PixelSeal,multispectral2__books,JPEG 30,clean,0.5078125,False
+PixelSeal,multispectral2__books,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral2__books,Resize 0.75×,clean,0.4921875,False
+PixelSeal,multispectral2__books,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral2__books,Resize 0.5×,clean,0.4921875,False
+PixelSeal,multispectral2__books,Resize 0.25×,marked,1.0,True
+PixelSeal,multispectral2__books,Resize 0.25×,clean,0.44140625,False
+PixelSeal,multispectral2__books,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral2__books,Blur σ=1,clean,0.5,False
+PixelSeal,multispectral2__books,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral2__books,Blur σ=2,clean,0.53515625,False
+PixelSeal,multispectral2__books,Noise σ=5,marked,0.9921875,True
+PixelSeal,multispectral2__books,Noise σ=5,clean,0.5,False
+PixelSeal,multispectral2__books,Noise σ=15,marked,0.765625,False
+PixelSeal,multispectral2__books,Noise σ=15,clean,0.44921875,False
+PixelSeal,multispectral2__books,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral2__books,Brightness +30%,clean,0.4921875,False
+PixelSeal,multispectral2__books,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral2__books,Contrast −30%,clean,0.46484375,False
+PixelSeal,multispectral2__books,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral2__books,Saturation +50%,clean,0.46875,False
+PixelSeal,multispectral2__books,Crop 75%,marked,1.0,True
+PixelSeal,multispectral2__books,Crop 75%,clean,0.48828125,False
+PixelSeal,multispectral2__books,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral2__books,Rotate 2°,clean,0.51171875,False
+PixelSeal,multispectral2__books,Flip,marked,1.0,True
+PixelSeal,multispectral2__books,Flip,clean,0.48046875,False
+PixelSeal,multispectral3__AfricanAmericanMale,None,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,None,clean,0.49609375,False
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 90,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 90,clean,0.48046875,False
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 75,marked,0.99609375,True
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 75,clean,0.48046875,False
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 50,marked,0.97265625,True
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 50,clean,0.46875,False
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 30,marked,0.8359375,False
+PixelSeal,multispectral3__AfricanAmericanMale,JPEG 30,clean,0.5078125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Resize 0.75×,clean,0.453125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Resize 0.5×,clean,0.45703125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Resize 0.25×,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Resize 0.25×,clean,0.4453125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Blur σ=1,clean,0.46875,False
+PixelSeal,multispectral3__AfricanAmericanMale,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Blur σ=2,clean,0.4921875,False
+PixelSeal,multispectral3__AfricanAmericanMale,Noise σ=5,marked,0.96484375,True
+PixelSeal,multispectral3__AfricanAmericanMale,Noise σ=5,clean,0.48828125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Noise σ=15,marked,0.67578125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Noise σ=15,clean,0.4921875,False
+PixelSeal,multispectral3__AfricanAmericanMale,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Brightness +30%,clean,0.6171875,False
+PixelSeal,multispectral3__AfricanAmericanMale,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Contrast −30%,clean,0.50390625,False
+PixelSeal,multispectral3__AfricanAmericanMale,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Saturation +50%,clean,0.48828125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Crop 75%,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Crop 75%,clean,0.5,False
+PixelSeal,multispectral3__AfricanAmericanMale,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Rotate 2°,clean,0.51953125,False
+PixelSeal,multispectral3__AfricanAmericanMale,Flip,marked,1.0,True
+PixelSeal,multispectral3__AfricanAmericanMale,Flip,clean,0.48046875,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,None,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,None,clean,0.45703125,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 90,marked,0.9921875,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 90,clean,0.44921875,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 75,marked,0.99609375,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 75,clean,0.46484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 50,marked,0.97265625,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 50,clean,0.50390625,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 30,marked,0.92578125,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,JPEG 30,clean,0.55078125,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Resize 0.75×,clean,0.4609375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Resize 0.5×,clean,0.484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Resize 0.25×,marked,0.90625,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Resize 0.25×,clean,0.484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Blur σ=1,marked,0.99609375,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Blur σ=1,clean,0.484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Blur σ=2,marked,0.99609375,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Blur σ=2,clean,0.484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Noise σ=5,marked,0.9921875,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Noise σ=5,clean,0.4921875,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Noise σ=15,marked,0.8125,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Noise σ=15,clean,0.4921875,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Brightness +30%,clean,0.46484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Contrast −30%,clean,0.46875,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Saturation +50%,clean,0.46484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Crop 75%,marked,0.9921875,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Crop 75%,clean,0.4765625,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Rotate 2°,clean,0.484375,False
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Flip,marked,1.0,True
+PixelSeal,multispectral3__AsianFemaleWithFlowers,Flip,clean,0.45703125,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,None,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,None,clean,0.49609375,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 90,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 90,clean,0.4765625,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 75,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 75,clean,0.50390625,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 50,marked,0.98828125,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 50,clean,0.5,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 30,marked,0.8828125,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,JPEG 30,clean,0.5234375,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Resize 0.75×,clean,0.47265625,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Resize 0.5×,clean,0.5078125,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Resize 0.25×,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Resize 0.25×,clean,0.46875,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Blur σ=1,clean,0.5078125,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Blur σ=2,clean,0.5,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Noise σ=5,marked,0.984375,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Noise σ=5,clean,0.47265625,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Noise σ=15,marked,0.76953125,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Noise σ=15,clean,0.50390625,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Brightness +30%,clean,0.47265625,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Contrast −30%,clean,0.46875,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Saturation +50%,clean,0.49609375,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Crop 75%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Crop 75%,clean,0.47265625,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Rotate 2°,clean,0.5,False
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Flip,marked,1.0,True
+PixelSeal,multispectral3__CaucasianAsianAfricanAmerican,Flip,clean,0.5,False
+PixelSeal,multispectral3__CaucasianFemale,None,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,None,clean,0.47265625,False
+PixelSeal,multispectral3__CaucasianFemale,JPEG 90,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,JPEG 90,clean,0.45703125,False
+PixelSeal,multispectral3__CaucasianFemale,JPEG 75,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,JPEG 75,clean,0.48046875,False
+PixelSeal,multispectral3__CaucasianFemale,JPEG 50,marked,0.98046875,True
+PixelSeal,multispectral3__CaucasianFemale,JPEG 50,clean,0.50390625,False
+PixelSeal,multispectral3__CaucasianFemale,JPEG 30,marked,0.890625,False
+PixelSeal,multispectral3__CaucasianFemale,JPEG 30,clean,0.48046875,False
+PixelSeal,multispectral3__CaucasianFemale,Resize 0.75×,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Resize 0.75×,clean,0.48828125,False
+PixelSeal,multispectral3__CaucasianFemale,Resize 0.5×,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Resize 0.5×,clean,0.46875,False
+PixelSeal,multispectral3__CaucasianFemale,Resize 0.25×,marked,0.984375,True
+PixelSeal,multispectral3__CaucasianFemale,Resize 0.25×,clean,0.45703125,False
+PixelSeal,multispectral3__CaucasianFemale,Blur σ=1,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Blur σ=1,clean,0.46484375,False
+PixelSeal,multispectral3__CaucasianFemale,Blur σ=2,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Blur σ=2,clean,0.4609375,False
+PixelSeal,multispectral3__CaucasianFemale,Noise σ=5,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Noise σ=5,clean,0.421875,False
+PixelSeal,multispectral3__CaucasianFemale,Noise σ=15,marked,0.74609375,False
+PixelSeal,multispectral3__CaucasianFemale,Noise σ=15,clean,0.51171875,False
+PixelSeal,multispectral3__CaucasianFemale,Brightness +30%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Brightness +30%,clean,0.46875,False
+PixelSeal,multispectral3__CaucasianFemale,Contrast −30%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Contrast −30%,clean,0.484375,False
+PixelSeal,multispectral3__CaucasianFemale,Saturation +50%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Saturation +50%,clean,0.48046875,False
+PixelSeal,multispectral3__CaucasianFemale,Crop 75%,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Crop 75%,clean,0.49609375,False
+PixelSeal,multispectral3__CaucasianFemale,Rotate 2°,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Rotate 2°,clean,0.47265625,False
+PixelSeal,multispectral3__CaucasianFemale,Flip,marked,1.0,True
+PixelSeal,multispectral3__CaucasianFemale,Flip,clean,0.484375,False

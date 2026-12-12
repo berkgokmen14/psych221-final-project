@@ -3,3 +3,4 @@ ssim,0.0157
 scielab,0.1872
 cielab,0.1050
 lpips,0.3245
+lpips_vgg,0.8239

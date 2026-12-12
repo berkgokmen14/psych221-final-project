@@ -37,7 +37,7 @@ results/
   ai-vs-pixelseal/...                       AI vs. PixelSeal marked
 ```
 
-Each comparison writes the same files as the original: 4 matrices, 10 tables and 10 figures. Table columns are named
+Each comparison writes the same files as the original: 5 matrices, 10 tables and 11 figures. Table columns are named
 after the two sets, for example `ai_mean`, `trustmark_mean` and `mean_diff_trustmark_minus_ai` in `appearance.csv`.
 Rerunning `python -m src.analyze` on the existing camera-vs-AI matrices reproduces every committed table and figure
 byte-for-byte. The metric implementations and evaluation design (§3.1–3.2 of REPORT.md) are unchanged. The
@@ -45,12 +45,12 @@ byte-for-byte. The metric implementations and evaluation design (§3.1–3.2 of 
 
 ## 4. Results at a glance
 
-| Watermark | SSIM ↑ | S-CIELAB ΔE00 ↓ | CIELAB ΔE00 ↓ | LPIPS ↓ |
-|---|---|---|---|---|
-| DWT-DCT | 0.9949 ± 0.0012 | 0.311 ± 0.077 | 0.559 ± 0.109 | 0.0069 ± 0.0062 |
-| TrustMark | 0.9940 ± 0.0036 | 0.391 ± 0.096 | 0.402 ± 0.058 | **0.0025** ± 0.0007 |
-| PixelSeal | 0.9891 ± 0.0148 | **0.274** ± 0.047 | **0.247** ± 0.058 | 0.0059 ± 0.0041 |
-| *Camera vs. AI, true pairs (REPORT.md)* | *0.533* | *11.85* | *11.23* | *0.477* |
+| Watermark | SSIM ↑ | S-CIELAB ΔE00 ↓ | CIELAB ΔE00 ↓ | LPIPS ↓ | LPIPS (VGG) ↓ |
+|---|---|---|---|---|---|
+| DWT-DCT | 0.9949 ± 0.0012 | 0.311 ± 0.077 | 0.559 ± 0.109 | 0.0069 ± 0.0062 | 0.044 ± 0.034 |
+| TrustMark | 0.9940 ± 0.0036 | 0.391 ± 0.096 | 0.402 ± 0.058 | **0.0025** ± 0.0007 | **0.028** ± 0.010 |
+| PixelSeal | 0.9891 ± 0.0148 | **0.274** ± 0.047 | **0.247** ± 0.058 | 0.0059 ± 0.0041 | 0.038 ± 0.024 |
+| *Camera vs. AI, true pairs (REPORT.md)* | *0.533* | *11.85* | *11.23* | *0.477* | *0.546* |
 
 (Mean ± sd over the 60 true pairs. For every watermark and metric: AUC = 1.000, top-1 = 100%, Wilcoxon p < 10⁻¹⁰.
 Mismatched AI-vs-marked pairs give SSIM ≈ 0.33, S-CIELAB ≈ 26.2, LPIPS ≈ 0.76, close to the camera-vs-AI baseline.)
@@ -78,7 +78,10 @@ the two distributions are separated by an order of magnitude:
 | TrustMark | 0.005 | 0.509 | 0.65 | 5.26 |
 | PixelSeal | 0.018 | 0.512 | 0.41 | 5.38 |
 
-A single cut-off, such as LPIPS < 0.1 or ΔE00 < 1, labels every pair correctly. The separation d′ reaches 6.5–8.2 for
+A single cut-off, such as LPIPS < 0.1 or ΔE00 < 1, labels every pair correctly. LPIPS (VGG) needs a higher cut-off
+(worst true pair 0.18 for DWT-DCT, best mismatched pair 0.53). VGG scores the watermarks 6–11× higher than AlexNet
+does, but ranks them the same way (TrustMark < PixelSeal < DWT-DCT). On a 10-image sample, the extra score comes from VGG's
+deep layers (3–5), not its first layer, so the perturbation is amplified through VGG's deeper conv stack rather than seen at pixel scale. The separation d′ reaches 6.5–8.2 for
 SSIM and LPIPS, against 1.8 and 3.2 for camera vs. AI. All four metrics confirm that the watermarks preserve scene identity
 completely. That is expected, but it confirms that the full-matrix design behaves sensibly at the other extreme.
 
